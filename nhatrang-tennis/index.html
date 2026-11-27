@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="1월 13일~20일 나트랑·달랏 테니스 여행 일차별 시간표와 항공·숙소·코트 안내">
+<meta property="og:title" content="나트랑 · 달랏 테니스 여행">
+<meta property="og:description" content="1월 13일~20일 일차별 시간표 · 항공 · 숙소 · 테니스 코트">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+<title>나트랑 달랏 테니스 여행</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Gothic+A1:wght@400;500;700;800&display=swap">
+<style>
+html{-webkit-text-size-adjust:100%}
+body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+/* Layout: 하드코트색 머리띠 → 한눈에 보기(동선·항공·숙소·코트) → 고정 날짜 바 → 일차별 시간표(왼쪽 일차, 오른쪽 시간순 행). 테니스 시간만 공 색으로 강조. */
+:root{
+  --bg:#F2F5F3; --surface:#FFFFFF; --ink:#10282C; --muted:#586B6E; --line:#D5DEDB;
+  --court:#17496E; --court-ink:#F1F6F9; --court-dim:#BCD0DE; --court-line:rgba(255,255,255,.2);
+  --ball:#D9E650; --ball-ink:#222E06; --tennis-tint:#EDF3C2;
+  --sea:#0B7EA3; --pine:#2C7A54; --slate:#6A7882; --link:#0B6A8C;
+  --font-body:"Gothic A1","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  --font-num:"Barlow Condensed","Arial Narrow","Gothic A1","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0C181B; --surface:#132327; --ink:#E4EDEA; --muted:#93A6A7; --line:#243B40;
+    --court:#113650; --court-ink:#EAF2F5; --court-dim:#A9C0CF; --court-line:rgba(255,255,255,.16);
+    --ball:#D9E650; --ball-ink:#222E06; --tennis-tint:#27320F;
+    --sea:#4DB5D6; --pine:#5DB389; --slate:#9AA8B1; --link:#6CC4E0;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0C181B; --surface:#132327; --ink:#E4EDEA; --muted:#93A6A7; --line:#243B40;
+  --court:#113650; --court-ink:#EAF2F5; --court-dim:#A9C0CF; --court-line:rgba(255,255,255,.16);
+  --ball:#D9E650; --ball-ink:#222E06; --tennis-tint:#27320F;
+  --sea:#4DB5D6; --pine:#5DB389; --slate:#9AA8B1; --link:#6CC4E0;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 .9375rem/1.6 var(--font-body);-webkit-font-smoothing:antialiased;word-break:keep-all}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:58rem;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--link);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.sea{--city:var(--sea)} .pine{--city:var(--pine)} .slate{--city:var(--slate)}
+
+/* 머리띠 */
+.hero{position:relative;overflow:hidden;background:var(--court);color:var(--court-ink)}
+.court{position:absolute;right:-3rem;top:50%;width:27rem;aspect-ratio:78/36;transform:translateY(-50%) rotate(-9deg);border:2px solid var(--court-line);
+  background:
+    linear-gradient(var(--court-line),var(--court-line)) 0 12.5%/100% 2px no-repeat,
+    linear-gradient(var(--court-line),var(--court-line)) 0 87.5%/100% 2px no-repeat,
+    linear-gradient(var(--court-line),var(--court-line)) 50% 0/3px 100% no-repeat,
+    linear-gradient(var(--court-line),var(--court-line)) 23.08% 50%/2px 75% no-repeat,
+    linear-gradient(var(--court-line),var(--court-line)) 76.92% 50%/2px 75% no-repeat,
+    linear-gradient(var(--court-line),var(--court-line)) 50% 50%/53.85% 2px no-repeat}
+.hero-in{position:relative;padding-block:2.25rem 2rem}
+.eyebrow{margin:0;font:600 1.125rem/1.3 var(--font-num);letter-spacing:.05em;color:var(--court-dim)}
+h1{margin:.4rem 0 1rem;font-size:clamp(2rem,7.5vw,3.25rem);font-weight:800;line-height:1.14;letter-spacing:-.02em;text-wrap:balance}
+.facts{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;list-style:none;margin:0;padding:0;color:var(--court-dim)}
+.facts b{font:700 1.6rem/1 var(--font-num);color:var(--court-ink);margin-inline:.05em}
+.meet{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;margin:1.25rem 0 0}
+.pill{background:var(--ball);color:var(--ball-ink);font:700 1.0625rem/1.4 var(--font-num);letter-spacing:.03em;padding:.1rem .75rem;border-radius:999px}
+
+/* 한눈에 보기 */
+.glance{padding-block:1.75rem 2.25rem}
+.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;margin:0;padding:0}
+.route li{position:relative;padding:1.3rem .5rem 0 0;display:flex;flex-direction:column;font-size:.75rem;line-height:1.45;color:var(--muted)}
+.route li::before{content:"";position:absolute;top:0;left:0;width:.75rem;height:.75rem;border-radius:50%;background:var(--city)}
+.route li::after{content:"";position:absolute;top:.3rem;left:1rem;right:.25rem;height:2px;background:var(--line)}
+.route li:last-child::after{display:none}
+.route b{font-size:.9375rem;color:var(--ink)}
+.route .when{font:600 .9375rem/1.3 var(--font-num);font-variant-numeric:tabular-nums}
+.blocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.75rem 2rem;margin-top:2rem}
+.block{min-width:0}
+.block h2{margin:0;padding-bottom:.4rem;border-bottom:2px solid var(--ink);font-size:.8125rem;font-weight:700}
+.entry{padding:.65rem 0;border-bottom:1px solid var(--line)}
+.entry .when{font:600 .9375rem/1.3 var(--font-num);font-variant-numeric:tabular-nums;letter-spacing:.02em;color:var(--city,var(--muted))}
+.entry .name{font-weight:700}
+.entry .sub{font-size:.8125rem;color:var(--muted);overflow-wrap:anywhere}
+.fl{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem .5rem;font-weight:700}
+.fl .t{font:700 1.375rem/1.2 var(--font-num);font-variant-numeric:tabular-nums}
+.fl .arrow{color:var(--muted);font-weight:400}
+
+/* 날짜 바 */
+.daynav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-block:1px solid var(--line)}
+.scroller{display:flex;gap:.4rem;overflow-x:auto;padding-block:.55rem;scrollbar-width:none}
+.scroller::-webkit-scrollbar{display:none}
+.chip{position:relative;flex:1 0 auto;display:flex;flex-direction:column;align-items:center;min-width:3.5rem;padding:.3rem .6rem;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit;line-height:1.25;cursor:pointer}
+.chip b{font:700 1.125rem/1.2 var(--font-num);letter-spacing:.02em}
+.chip span{font-size:.75rem;color:var(--muted)}
+.chip[aria-current="true"]{background:var(--court);border-color:var(--court);color:var(--court-ink)}
+.chip[aria-current="true"] span{color:var(--court-dim)}
+.chip.is-today::after{content:"";position:absolute;top:.3rem;right:.35rem;width:.45rem;height:.45rem;border-radius:50%;background:var(--ball);box-shadow:0 0 0 1px var(--ball-ink)}
+
+/* 시간표 */
+.filters{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;padding-block:1.25rem .25rem}
+.fbtn{font:inherit;font-size:.875rem;padding:.3rem .85rem;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer}
+.fbtn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.count{margin-left:auto;font-size:.8125rem;color:var(--muted)}
+.day{display:grid;gap:.75rem 1.5rem;padding-block:1.5rem;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 4.25rem)}
+.day + .day{border-top:1px solid var(--line)}
+.dayhead{display:flex;align-items:center;gap:.9rem;min-width:0}
+.daynum{display:flex;flex-direction:column;font:700 3.25rem/.9 var(--font-num);font-variant-numeric:tabular-nums}
+.daynum small{font-size:.8125rem;line-height:1.2;letter-spacing:.14em;color:var(--muted)}
+.daymeta{display:flex;flex-direction:column;gap:.1rem;min-width:0}
+.daymeta .date{font-size:1.0625rem;font-weight:800}
+.today{margin-left:.4rem;padding:.05rem .5rem;border-radius:999px;background:var(--ball);color:var(--ball-ink);font-size:.75rem;font-weight:700;vertical-align:middle}
+.cities{display:flex;flex-wrap:wrap;gap:.1rem .4rem;font-size:.875rem;color:var(--muted)}
+.cities .c{display:inline-flex;align-items:center;gap:.3rem;color:var(--ink);font-weight:500}
+.cities .c::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--city)}
+.daysum{font-size:.8125rem;color:var(--muted)}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);min-width:0}
+.row{display:grid;grid-template-columns:5.75rem minmax(0,1fr);gap:.75rem;padding:.7rem .6rem;border-bottom:1px solid var(--line)}
+.row.is-tennis{background:var(--tennis-tint)}
+.time{font:600 1.125rem/1.4 var(--font-num);font-variant-numeric:tabular-nums;letter-spacing:.01em;white-space:nowrap}
+.rowhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.2rem .6rem}
+.row h4{margin:0;font-size:1rem;font-weight:700;line-height:1.45}
+.tag{font-size:.75rem;color:var(--muted);white-space:nowrap}
+.is-tennis .tag{padding:.05rem .55rem;border-radius:999px;background:var(--ball);color:var(--ball-ink);font-weight:700}
+.note{margin:.15rem 0 0;font-size:.875rem;color:var(--muted)}
+.is-tennis .note{color:var(--ink)}
+.places{display:flex;flex-wrap:wrap;gap:.35rem;list-style:none;margin:.45rem 0 .1rem;padding:0}
+.places li{padding:.1rem .65rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.8125rem}
+.addr{margin:.3rem 0 0;font-size:.8125rem;color:var(--muted);overflow-wrap:anywhere}
+.empty{padding-block:2rem;color:var(--muted)}
+footer{margin-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.8125rem}
+footer .wrap{padding-block:1.25rem 2.5rem}
+footer p{margin:0 0 .25rem;max-width:42rem}
+
+@media (min-width:48rem){
+  .hero-in{padding-block:3rem 2.5rem}
+  .route li{font-size:.8125rem}
+  .day{grid-template-columns:11rem minmax(0,1fr);padding-block:2rem}
+  .dayhead{flex-direction:column;align-items:flex-start;gap:.5rem;align-self:start;position:sticky;top:calc(env(safe-area-inset-top,0px) + 5rem)}
+  .daynum{font-size:4.25rem}
+  .row{grid-template-columns:7rem minmax(0,1fr);padding-inline:.9rem}
+}
+@media (max-width:30rem){
+  .court{right:-13rem;opacity:.7}
+}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="court" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <p class="eyebrow">2027. 1. 13 (수) – 1. 20 (수)</p>
+    <h1>나트랑 · 달랏<br>테니스 여행</h1>
+    <ul class="facts">
+      <li><b>8</b>일 일정</li>
+      <li>테니스 <b>6</b>회 · <b>16</b>시간</li>
+      <li>숙소 <b>3</b>곳</li>
+    </ul>
+    <p class="meet"><span class="pill" id="dday" hidden></span><span>1월 13일 (수) 17:00 공항호텔 집결</span></p>
+  </div>
+</header>
+
+<section class="glance" aria-label="한눈에 보기">
+  <div class="wrap">
+    <ol class="route" aria-label="이동 경로">
+      <li class="slate"><b>인천</b><span class="when">1/13</span><span>공항호텔 1박</span></li>
+      <li class="sea"><b>나트랑</b><span class="when">1/14–16</span><span>2박 · 테니스 3회</span></li>
+      <li class="pine"><b>달랏</b><span class="when">1/16–19</span><span>3박 · 테니스 3회</span></li>
+      <li class="sea"><b>나트랑</b><span class="when">1/19</span><span>야시장 · 밤 출국</span></li>
+      <li class="slate"><b>인천</b><span class="when">1/20</span><span>05:35 도착</span></li>
+    </ol>
+
+    <div class="blocks">
+      <div class="block">
+        <h2>항공 · 비엣젯항공</h2>
+        <div class="entry">
+          <div class="when">가는 편 · VJ837 · 1월 14일 (목)</div>
+          <div class="fl"><span class="t">07:00</span>인천 <span class="arrow">→</span> <span class="t">10:10</span>나트랑</div>
+        </div>
+        <div class="entry">
+          <div class="when">오는 편 · VJ834 · 1월 19일 (화)</div>
+          <div class="fl"><span class="t">22:45</span>나트랑 <span class="arrow">→</span> <span class="t">05:35</span>인천</div>
+          <div class="sub">1월 20일 (수) 새벽 도착</div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h2>숙소</h2>
+        <div class="entry slate">
+          <div class="when">1/13 · 1박</div>
+          <div class="name">공항호텔</div>
+        </div>
+        <div class="entry sea">
+          <div class="when">1/14–16 · 2박 · 나트랑</div>
+          <div class="name">파나마 나트랑 호텔</div>
+          <div class="sub">39 Hùng Vương, Nha Trang Ward · <a href="https://www.google.com/maps/search/?api=1&query=39%20H%C3%B9ng%20V%C6%B0%C6%A1ng%2C%20Nha%20Trang" target="_blank" rel="noopener">지도</a></div>
+        </div>
+        <div class="entry pine">
+          <div class="when">1/16–19 · 3박 · 달랏</div>
+          <div class="name">달랏 에덴시 레이크 리조트</div>
+          <div class="sub">Tuyen Lam Lake, Zone VII.2, Xuân Hương - Đà Lạt, Lâm Đồng 670000 · <a href="https://www.google.com/maps/search/?api=1&query=Dalat%20Edensee%20Lake%20Resort%2C%20Tuyen%20Lam%20Lake%2C%20%C4%90%C3%A0%20L%E1%BA%A1t" target="_blank" rel="noopener">지도</a></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h2>테니스 코트</h2>
+        <div class="entry sea">
+          <div class="when">나트랑 · 3회 · 8시간</div>
+          <div class="name">콩꿘테니스장</div>
+          <div class="sub">Sân bóng tennis Không quân<br>105B Nguyễn Thị Minh Khai, Nha Trang, Khánh Hòa 650000 · <a href="https://www.google.com/maps/search/?api=1&query=S%C3%A2n%20b%C3%B3ng%20tennis%20Kh%C3%B4ng%20qu%C3%A2n%2C%20105B%20Nguy%E1%BB%85n%20Th%E1%BB%8B%20Minh%20Khai%2C%20Nha%20Trang" target="_blank" rel="noopener">지도</a></div>
+          <div class="sub">1/14 14–16시 · 1/15, 1/16 9–12시</div>
+        </div>
+        <div class="entry pine">
+          <div class="when">달랏 · 3회 · 8시간</div>
+          <div class="name">달랏 에덴시 레이크 리조트 테니스장</div>
+          <div class="sub">1/17, 1/18 9–12시 · 1/19 8–10시</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<nav class="daynav" aria-label="일차 바로가기">
+  <div class="wrap"><div class="scroller" id="daynav"></div></div>
+</nav>
+
+<main class="wrap">
+  <div class="filters" role="group" aria-label="일정 종류">
+    <button class="fbtn" id="f-all" type="button" data-cat="all" aria-pressed="true">전체</button>
+    <button class="fbtn" id="f-tennis" type="button" data-cat="tennis" aria-pressed="false">테니스</button>
+    <button class="fbtn" id="f-tour" type="button" data-cat="tour" aria-pressed="false">관광</button>
+    <button class="fbtn" id="f-meal" type="button" data-cat="meal" aria-pressed="false">식사</button>
+    <button class="fbtn" id="f-move" type="button" data-cat="move" aria-pressed="false">이동·항공</button>
+    <button class="fbtn" id="f-stay" type="button" data-cat="stay" aria-pressed="false">숙소·휴식</button>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+  <div id="days"></div>
+  <p class="empty" id="empty" hidden>해당하는 일정이 없습니다.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Google 스프레드시트 「나트랑테니스여행」의 내용을 2026년 11월 27일에 옮겼습니다. 시트가 바뀌어도 이 페이지는 자동으로 바뀌지 않습니다.</p>
+    <p>시트에 연도가 없어, 날짜와 요일이 맞는 2027년으로 표시했습니다. · <a href="https://docs.google.com/spreadsheets/d/1R8n3JQPeJaZE9Y-AEepD0bxblWXVn6x7jQLt1kHF3wc/htmlview" target="_blank" rel="noopener">원본 시트 열기</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var CITY = { icn: ['인천', 'slate'], nha: ['나트랑', 'sea'], dal: ['달랏', 'pine'] };
+  var CAT = { tennis: '테니스', tour: '관광', meal: '식사', move: '이동·항공', stay: '숙소·휴식' };
+  var MAP = 'https://www.google.com/maps/search/?api=1&query=';
+
+  // 시트 한 줄 = 항목 하나. c: 종류(첫 번째가 대표), n: 비고, p: 비고에 나열된 장소, a: [주소, 지도 검색어]
+  var DAYS = [
+    { n: 0, d: '1월 13일', w: '수', cities: ['icn'], items: [
+      { t: '17:00', h: '호텔집결', c: ['stay'], n: '공항호텔' },
+      { t: '17:00~19:00', h: '저녁식사 및 휴식', c: ['meal', 'stay'] },
+      { t: '19:00~', h: '호텔휴식', c: ['stay'], n: '공항호텔' }
+    ] },
+    { n: 1, d: '1월 14일', w: '목', cities: ['icn', 'nha'], items: [
+      { t: '04:30~05:00', h: '기상/체크아웃', c: ['stay'], n: '공항호텔' },
+      { t: '05:00~05:30', h: '공항으로 이동', c: ['move'] },
+      { t: '05:30~07:00', h: '출국절차', c: ['move', 'meal'], n: '공항에서 아침식사' },
+      { t: '07:00~10:10', h: '나트랑 도착', c: ['move'], n: '비엣젯항공 · VJ837' },
+      { t: '10:10~11:00', h: '나트랑 입국절차', c: ['move'] },
+      { t: '11:00~13:00', h: '호텔이동/체크인', c: ['stay', 'meal', 'move'], n: '점심식사(장터국밥) · 파나마 나트랑 호텔',
+        a: ['39 Hùng Vương, Nha Trang Ward', '39 Hùng Vương, Nha Trang'] },
+      { t: '13:00~14:00', h: '휴식', c: ['stay'] },
+      { t: '14:00~16:00', h: '테니스 운동', c: ['tennis'], n: 'Sân bóng tennis Không quân (콩꿘테니스장)',
+        a: ['105B Nguyễn Thị Minh Khai, Nha Trang, Khánh Hòa 650000', 'Sân bóng tennis Không quân, 105B Nguyễn Thị Minh Khai, Nha Trang'] },
+      { t: '16:00~17:00', h: '휴식', c: ['stay'], n: '나트랑 해변' },
+      { t: '17:00~21:00', h: '여행/식사/마사지', c: ['tour', 'meal'], p: ['담시장', '반미판(저녁)', '센스파(마사지)'] },
+      { t: '21:00~', h: '호텔휴식', c: ['stay'] }
+    ] },
+    { n: 2, d: '1월 15일', w: '금', cities: ['nha'], items: [
+      { t: '07:00~09:00', h: '호텔 조식', c: ['meal'] },
+      { t: '09:00~12:00', h: '테니스 운동', c: ['tennis'], n: '콩꿘테니스장' },
+      { t: '12:00~14:00', h: '중식 및 휴식', c: ['meal', 'stay'], n: '분짜 하이까(쌀국수) 및 호텔' },
+      { t: '14:00~21:00', h: '나트랑 여행', c: ['tour', 'meal'], p: ['혼쫑곶', '룽선사', '포나가르사원', '쏨모이시장', '루엉쏭깡(랍스터맛집)', '온시스파(마사지)'] },
+      { t: '21:00~', h: '호텔휴식', c: ['stay'] }
+    ] },
+    { n: 3, d: '1월 16일', w: '토', cities: ['nha', 'dal'], items: [
+      { t: '07:00~09:00', h: '호텔 조식', c: ['meal'] },
+      { t: '09:00~12:00', h: '테니스 운동', c: ['tennis'], n: '콩꿘테니스장' },
+      { t: '12:00~13:00', h: '중식 및 체크아웃', c: ['meal', 'stay'], n: '현지식(호텔주변), 호텔 추가요금 지불' },
+      { t: '13:00~17:00', h: '달랏 이동/숙소도착', c: ['move', 'stay'], n: '달랏 에덴시 레이크 리조트',
+        a: ['Tuyen Lam Lake, Zone VII.2, Xuân Hương - Đà Lạt, Lâm Đồng 670000 베트남', 'Dalat Edensee Lake Resort, Tuyen Lam Lake, Đà Lạt'] },
+      { t: '17:00~21:00', h: '달랏 여행', c: ['tour', 'meal'], p: ['달랏시장', '야시장', '곡하탄(한국인 찾는 맛집)', '엇케어스파(마사지)'] },
+      { t: '21:00~', h: '숙소도착 및 휴식', c: ['stay'] }
+    ] },
+    { n: 4, d: '1월 17일', w: '일', cities: ['dal'], items: [
+      { t: '07:00~09:00', h: '호텔 조식', c: ['meal'] },
+      { t: '09:00~12:00', h: '테니스 운동', c: ['tennis'], n: '달랏 에덴시 레이크 리조트 테니스장' },
+      { t: '12:00~14:00', h: '중식 및 휴식', c: ['meal', 'stay'], n: '퍼히에우(쌀국수)' },
+      { t: '14:00~20:00', h: '달랏 여행', c: ['tour'], p: ['달랏기차역', '린푸억사원', '크레이지하우스', '쭉럼 선원과 로빈힐(케이블카)', '다딴라폭포'] },
+      { t: '21:00~', h: '호텔휴식', c: ['stay'] }
+    ] },
+    { n: 5, d: '1월 18일', w: '월', cities: ['dal'], items: [
+      { t: '07:00~09:00', h: '호텔 조식', c: ['meal'] },
+      { t: '09:00~12:00', h: '테니스 운동', c: ['tennis'], n: '달랏 에덴시 레이크 리조트 테니스장' },
+      { t: '12:00~14:00', h: '중식 및 휴식', c: ['meal', 'stay'], n: '호텔식(또는 커라면)' },
+      { t: '14:00~20:00', h: '달랏 여행', c: ['tour', 'meal'], p: ['화손딘짱', '랑비앙산', '뚜엣띤꼭', '안스파테라피(마사지)', '달랏땡큐식당(한국식)'] },
+      { t: '20:00~22:00', h: '숙소도착 및 휴식', c: ['stay'] }
+    ] },
+    { n: 6, d: '1월 19일', w: '화', cities: ['dal', 'nha'], items: [
+      { t: '07:00~08:00', h: '호텔 조식', c: ['meal'] },
+      { t: '08:00~10:00', h: '테니스 운동', c: ['tennis'], n: '달랏 에덴시 레이크 리조트 테니스장' },
+      { t: '10:00~11:00', h: '호텔체크아웃', c: ['stay'] },
+      { t: '11:00~12:00', h: '점심식사', c: ['meal'], n: '중식' },
+      { t: '12:00~16:00', h: '나트랑으로 이동', c: ['move'], n: '임차 버스로 이동' },
+      { t: '16:00~20:00', h: '나트랑 여행', c: ['tour', 'meal'], p: ['나트랑야시장', '포한폭(쌀국수)', '로얄살롱(마사지)'] },
+      { t: '20:00~22:45', h: '출국절차', c: ['move'] },
+      { t: '22:45~05:35', h: '인천공항 도착', c: ['move'], n: '비엣젯항공 · VJ834 · 다음 날 05:35 도착' }
+    ] },
+    { n: 7, d: '1월 20일', w: '수', cities: ['icn'], items: [
+      { t: '05:35~06:35', h: '입국절차', c: ['move'] },
+      { t: '06:35~08:00', h: '아침식사', c: ['meal'] },
+      { t: '08:00~', h: '각자 집으로', c: ['move'] }
+    ] }
+  ];
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function minutes(hm) { var p = hm.split(':'); return +p[0] * 60 + +p[1]; }
+  function tennisHours(day) {
+    var m = 0;
+    day.items.forEach(function (it) {
+      if (it.c[0] !== 'tennis') return;
+      var p = it.t.split('~');
+      if (p[1]) m += minutes(p[1]) - minutes(p[0]);
+    });
+    return m / 60;
+  }
+  function showTime(t) {
+    var p = t.split('~');
+    return p.length === 2 && p[1] ? p[0] + '–' + p[1] : t;
+  }
+
+  // 오늘 날짜 기준 상태 (연도는 요일이 맞는 2027년으로 가정)
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var dayIndex = Math.round((today - new Date(2027, 0, 13)) / 864e5); // 0~7이면 여행 중
+  var dday = document.getElementById('dday');
+  dday.textContent = dayIndex < 0 ? '출발까지 D-' + (-dayIndex) : dayIndex <= 7 ? '여행 중 · ' + dayIndex + '일차' : '다녀온 여행';
+  dday.hidden = false;
+
+  var daysEl = document.getElementById('days');
+  var navEl = document.getElementById('daynav');
+  var chips = [], sections = [];
+
+  DAYS.forEach(function (day) {
+    var isToday = day.n === dayIndex;
+
+    var chip = el('button', 'chip' + (isToday ? ' is-today' : ''));
+    chip.type = 'button';
+    chip.id = 'chip-' + day.n;
+    chip.setAttribute('aria-label', day.n + '일차 ' + day.d + ' ' + day.w + '요일');
+    chip.appendChild(el('b', '', 'D' + day.n));
+    chip.appendChild(el('span', '', day.d.replace('1월 ', '').replace('일', '') + ' ' + day.w));
+    navEl.appendChild(chip);
+    chips.push(chip);
+
+    var sec = el('section', 'day');
+    sec.id = 'day-' + day.n;
+
+    var head = el('div', 'dayhead');
+    var num = el('div', 'daynum');
+    num.appendChild(el('small', '', 'DAY'));
+    num.appendChild(document.createTextNode(day.n));
+    head.appendChild(num);
+    var meta = el('div', 'daymeta');
+    var date = el('div', 'date', day.d + ' (' + day.w + ')');
+    if (isToday) date.appendChild(el('span', 'today', '오늘'));
+    meta.appendChild(date);
+    var cities = el('div', 'cities');
+    day.cities.forEach(function (k, i) {
+      if (i) cities.appendChild(document.createTextNode('→'));
+      cities.appendChild(el('span', 'c ' + CITY[k][1], CITY[k][0]));
+    });
+    meta.appendChild(cities);
+    var th = tennisHours(day);
+    if (th) meta.appendChild(el('div', 'daysum', '테니스 ' + th + '시간'));
+    head.appendChild(meta);
+    sec.appendChild(head);
+
+    var rows = el('ol', 'rows');
+    day.items.forEach(function (it) {
+      var row = el('li', 'row' + (it.c[0] === 'tennis' ? ' is-tennis' : ''));
+      row.dataset.cats = it.c.join(' ');
+      row.appendChild(el('div', 'time', showTime(it.t)));
+      var body = el('div', 'body');
+      var rh = el('div', 'rowhead');
+      rh.appendChild(el('h4', '', it.h));
+      rh.appendChild(el('span', 'tag', CAT[it.c[0]]));
+      body.appendChild(rh);
+      if (it.n) body.appendChild(el('p', 'note', it.n));
+      if (it.p) {
+        var ul = el('ul', 'places');
+        it.p.forEach(function (name) { ul.appendChild(el('li', '', name)); });
+        body.appendChild(ul);
+      }
+      if (it.a) {
+        var addr = el('p', 'addr', it.a[0] + ' · ');
+        var link = el('a', '', '지도');
+        link.href = MAP + encodeURIComponent(it.a[1]);
+        link.target = '_blank';
+        link.rel = 'noopener';
+        addr.appendChild(link);
+        body.appendChild(addr);
+      }
+      row.appendChild(body);
+      rows.appendChild(row);
+    });
+    sec.appendChild(rows);
+    daysEl.appendChild(sec);
+    sections.push(sec);
+
+    chip.addEventListener('click', function () { sec.scrollIntoView({ block: 'start' }); });
+  });
+
+  // 종류별 보기
+  var buttons = [].slice.call(document.querySelectorAll('.fbtn'));
+  var countEl = document.getElementById('count');
+  var emptyEl = document.getElementById('empty');
+  function applyFilter(cat) {
+    var shown = 0;
+    sections.forEach(function (sec, i) {
+      var any = false;
+      [].forEach.call(sec.querySelectorAll('.row'), function (row) {
+        var ok = cat === 'all' || row.dataset.cats.split(' ').indexOf(cat) !== -1;
+        row.hidden = !ok;
+        if (ok) { any = true; shown++; }
+      });
+      sec.hidden = !any;
+      chips[i].disabled = !any;
+      chips[i].style.opacity = any ? '' : '.4';
+    });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.cat === cat)); });
+    countEl.textContent = (cat === 'all' ? '일정 ' : CAT[cat] + ' ') + shown + '개';
+    emptyEl.hidden = shown > 0;
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { applyFilter(b.dataset.cat); }); });
+  applyFilter('all');
+
+  // 스크롤 위치에 맞춰 날짜 바 표시
+  function setCurrent(i) {
+    chips.forEach(function (c, j) {
+      if (j === i) c.setAttribute('aria-current', 'true'); else c.removeAttribute('aria-current');
+    });
+    var c = chips[i];
+    navEl.scrollLeft = c.offsetLeft - navEl.offsetLeft - (navEl.clientWidth - c.offsetWidth) / 2;
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) setCurrent(sections.indexOf(en.target));
+      });
+    }, { rootMargin: '-15% 0px -75% 0px' });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
