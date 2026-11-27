@@ -120,7 +120,8 @@ def refresh_cache(races, cache, everything):
         results, roster = read_popup(r["sn"])
         read += 1
         time.sleep(PAUSE)
-        fresh[r["sn"]] = {**r, "done": r["state"] == "종료" and bool(results),
+        # 끝난 경기라도 출전 명단만 있고 순위·기록이 비어 있으면 다음 확인 때 다시 읽습니다.
+        fresh[r["sn"]] = {**r, "done": r["state"] == "종료" and any(e["rnk"] or e["rcd"] for e in results),
                           "results": results, "roster": roster if not results else []}
     return fresh, read
 
@@ -144,6 +145,15 @@ def date_label(ymd):
     return f"{d.month}. {d.day}.({DOW[d.weekday()]})"
 
 
+def pending_label(state):
+    """결과가 아직 없는 경기의 상태: 포털 상태가 '종료'면 결과 대기, '진행'이면 진행 중, 나머지는 경기 전."""
+    if "종료" in state:
+        return "결과 대기"
+    if "진행" in state:
+        return "진행 중"
+    return "경기 전"
+
+
 def value(e):
     v = {}
     if e["rnk"].isdigit() and int(e["rnk"]) > 0:
@@ -156,7 +166,7 @@ def value(e):
 
 
 def build(cache):
-    """페이지의 일정 행과 결과(열쇠 → 순위·기록).
+    """페이지의 일정 행, 결과(열쇠 → 순위·기록), 결과가 아직 없는 줄의 경기 상태(열쇠 → 경기 전·진행 중·결과 대기).
     행: [지역, 부, 학교급, 학교, 학년(학년 없는 종별은 0), 성별, 성명, 종목, 일자, 시간, 라운드, 비고, 계영 팀]"""
     # 기록에서 확인된 선수·학교의 지역, 지역의 부(1부·2부)
     player_region, school_region, region_groups = {}, {}, collections.defaultdict(collections.Counter)
@@ -177,7 +187,7 @@ def build(cache):
         for e in v["results"]:
             school_of.setdefault((e["region"], gender, e["name"]), e["school"])
 
-    rows, results, labels = set(), {}, set()
+    rows, results, pending, labels = set(), {}, {}, set()
     for v in cache.values():
         gender, level, grade = parse_cat(v["cat"])
         if not gender:
@@ -203,12 +213,13 @@ def build(cache):
                           start, round_name(v["group"], v["label"]), note, e["school"] if is_relay(v["typ"]) else ""))
             labels.add(stage)
             res = value(e) if has_result else {}
-            if not res:
-                continue
             for school in schools:
-                key = ([region, school, gender, v["typ"], stage] if is_relay(v["typ"])
-                       else [region, school, str(grade), e["name"], v["typ"], stage])
-                results["|".join(key)] = res
+                key = "|".join([region, school, gender, v["typ"], stage] if is_relay(v["typ"])
+                               else [region, school, str(grade), e["name"], v["typ"], stage])
+                if res:
+                    results[key] = res
+                else:
+                    pending[key] = pending_label(v["state"])
     order = {name: i for i, name in enumerate(REGIONS)}
     lvl = {"초등부": 0, "중등부": 1, "고등부": 2}
     rows = sorted(rows, key=lambda r: (order.get(r[0], 99), r[0], lvl.get(r[2], 9), r[3], r[4], r[5], r[6],
@@ -218,7 +229,8 @@ def build(cache):
         note.append("수영은 모든 종목을 결승 한 번으로 치르고, 지역마다 1부·2부로 나뉘어 따로 순위를 매깁니다")
     present = sorted({r[0] for r in rows}, key=lambda n: (order.get(n, 99), n))
     regions = [{"name": n, "token": REGIONS.get(n, n), "group": group_of.get(n, "")} for n in present]
-    return {"title": TITLE, "note": " / ".join(note), "regions": regions, "rows": [list(r) for r in rows]}, results
+    pending = {k: v for k, v in pending.items() if k not in results}
+    return {"title": TITLE, "note": " / ".join(note), "regions": regions, "rows": [list(r) for r in rows]}, results, pending
 
 
 def main():
@@ -230,9 +242,9 @@ def main():
     else:
         races = list_races()
         cache, read = refresh_cache(races, cache, everything)
-    schedule, results = build(cache)
+    schedule, results, pending = build(cache)
     print(f"경기 {len(races)}개 (이번에 읽은 경기 {read}개) · 지역 {len(schedule['regions'])}곳 · "
-          f"일정 {len(schedule['rows'])}건 · 결과 {len(results)}건")
+          f"일정 {len(schedule['rows'])}건 · 결과 {len(results)}건 · 결과 없는 줄 {len(pending)}건")
 
     CACHE.write_text(json.dumps({"version": CACHE_VERSION, "races": cache}, ensure_ascii=False, indent=1,
                                 sort_keys=True) + "\n", encoding="utf-8")
@@ -245,8 +257,10 @@ def main():
         print("index.html 일정 갱신")
 
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
-    if old.get("r") != results:
-        data = {"updatedAt": dt.datetime.now(KST).isoformat(timespec="seconds"), "source": LIST_URL, "r": results}
+    # r: 순위·기록, p: 결과가 아직 없는 줄의 경기 상태(경기 전·진행 중·결과 대기). 화면이 1분마다 다시 읽습니다.
+    if old.get("r") != results or old.get("p", {}) != pending:
+        data = {"updatedAt": dt.datetime.now(KST).isoformat(timespec="seconds"), "source": LIST_URL,
+                "r": results, "p": pending}
         OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
         print("official.json 갱신")
 

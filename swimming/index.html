@@ -223,6 +223,9 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
 .res .rs-rec { padding-inline: 2px; background: transparent; color: var(--ink); }
 .res .rs-adv { background: var(--ok-soft); color: var(--ok); }
 .res .rs-adv.no, .res .rs-st { background: var(--surface-2); color: var(--ink-3); }
+.res .rs-pend { background: var(--surface-2); color: var(--ink-3); font-weight: 600; }
+.res .rs-pend.live { background: var(--ok-soft); color: var(--ok); }
+.res .rs-pend.wait { background: var(--warn-bg); color: var(--warn-ink); }
 .live { display: flex; align-items: center; gap: 7px; margin: 8px 0 0; font-size: 13px; color: var(--ink-3); }
 .live i { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 0 var(--ok); animation: live 2s infinite; }
 .live.err i { background: var(--track); animation: none; }
@@ -353,6 +356,8 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
 .sh-foot { display: flex; justify-content: space-between; gap: 16px; margin-top: 18px; padding: 12px 32px 22px; border-top: 1px solid var(--line); font-size: 12px; color: var(--ink-3); }
 .sh-foot span:last-child { white-space: nowrap; }
 .sheet .rp, .pp .rp { margin-left: .4em; font-weight: 700; color: var(--track); white-space: nowrap; }
+.sheet .rp.pend, .pp .rp.pend { color: var(--ink-3); font-weight: 500; }
+.pp .rp-tbl .pend { font-size: 7.5pt; color: var(--ink-3); }
 
 /* ---------- 인쇄: A4 쪽마다 머리말·쪽번호, 학교/날짜 단위로 쪽 나눔 ---------- */
 /* 화면에서는 보이지 않는 곳에 쪽을 미리 배치해 높이를 재고, 인쇄할 때만 꺼내 보입니다. */
@@ -730,6 +735,8 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
   // OFFICIAL[열쇠] = 공식 기록 { rank, record, adv(true 결승 진출 · false 미진출), status(기권·실격·불참) }
   // official.json은 update.py가 포털에서 받아 만듭니다.
   let OFFICIAL = {};
+  // PENDING[열쇠] = 결과가 아직 없는 줄의 경기 상태(경기 전 · 진행 중 · 결과 대기), official.json의 p
+  let PENDING = {};
   const resByKey = (key) => OFFICIAL[key];
   const resOf = (r) => resByKey(r.key);
   // '결승(진출 시)' 줄은 같은 종목 예선 결과의 진출 여부를 따릅니다.
@@ -740,9 +747,12 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
     if (adv === false) return '<span class="badge out">미진출</span>';
     return badge(r.round);
   }
+  // 결과가 아직 없는 줄: 경기 전 · 진행 중 · 결과 대기
+  const pendOf = (r) => (resOf(r) ? '' : PENDING[r.key] || '');
+  const pendCls = (t) => (t === '진행 중' ? ' live' : t === '결과 대기' ? ' wait' : '');
   function resParts(r) {
     const v = resOf(r);
-    if (!v) return [];
+    if (!v) return pendOf(r) ? [[`rs-pend${pendCls(pendOf(r))}`, pendOf(r)]] : [];
     return [
       v.status && ['rs-st', v.status],
       v.rank && [v.rank <= 3 ? `rs-rank r${v.rank}` : 'rs-rank', `${v.rank}위`],
@@ -760,7 +770,7 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
   // 이미지·인쇄용 짧은 글자: "[1위] 12.34"
   function resPlain(r) {
     const v = resOf(r);
-    if (!v) return '';
+    if (!v) return pendOf(r) ? `<span class="rp pend">${esc(pendOf(r))}</span>` : '';
     const text = [v.rank ? rankHtml(v) : '', v.status && v.rank ? esc(v.status) : (!v.rank ? esc(v.status || '') : ''), esc(v.record || '')].filter(Boolean).join(' ');
     return text ? `<span class="rp">${text}</span>` : '';
   }
@@ -1252,6 +1262,19 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
     return out;
   }
   const hasResult = (v) => !!(v && (v.rank || v.record || v.status));
+  // 출전 n건 중 결과 m건 · 진행 중 a건 · 경기 전 b건, 그리고 보고서 이름(출전 현황 / 중간 보고 / 결과 보고)
+  function progressOf(entries) {
+    const done = entries.filter((e) => hasResult(e.v)).length;
+    const c = {};
+    entries.filter((e) => !hasResult(e.v)).forEach((e) => { const t = PENDING[e.r.key] || '경기 전'; c[t] = (c[t] || 0) + 1; });
+    const rest = ['진행 중', '결과 대기', '경기 전'].filter((k) => c[k]).map((k) => `${k} ${c[k]}건`);
+    return {
+      done,
+      text: `출전 ${entries.length}건 중 결과 ${done}건${rest.length ? ` · ${rest.join(' · ')}` : ''}`,
+      kind: !done ? '출전 현황 보고' : done < entries.length ? '경기 결과 중간 보고' : '경기 결과 보고',
+      cta: !done ? '출전 현황' : done < entries.length ? '결과 보고서 (중간)' : '결과 보고서',
+    };
+  }
   const medalsOf = (entries) => [1, 2, 3].map((k) => entries.filter((e) => e.v && e.v.rank === k).length);
   const medalChips = (m) => ['금', '은', '동'].map((t, i) => `<span class="medal-chip m${i + 1}"><i>${t}</i>${m[i]}</span>`).join('');
   const relayNames = (e) => (e.names.length > 4 ? `${esc(e.names[0])} 외 ${e.names.length - 1}명<small>등록 명단</small>` : esc(e.names.join(', ')));
@@ -1259,15 +1282,15 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
   function renderReportCta() {
     const el = $('#repCta');
     const entries = resultEntries(reportRows());
-    const done = entries.filter((e) => hasResult(e.v)).length;
-    el.hidden = !done;
-    if (!done) return;
+    el.hidden = !entries.length;
+    if (!entries.length) return;
     const m = medalsOf(entries);
+    const pg = progressOf(entries);
     el.innerHTML = `
       <div class="rep-cta-text">
-        <b>${esc(reportLabel())} 결과 보고서</b>
-        <div class="medals">${medalChips(m)}</div>
-        <span>출전 ${entries.length}건 중 결과 ${done}건 · 입상 ${m[0] + m[1] + m[2]}건 — 메달 집계·입상자 명단·전체 결과를 A4로 정리해요</span>
+        <b>${esc(reportLabel())} ${pg.cta}</b>
+        ${pg.done ? `<div class="medals">${medalChips(m)}</div>` : ''}
+        <span>${pg.text}${pg.done ? ` · 입상 ${m[0] + m[1] + m[2]}건` : ''} — ${pg.done ? '메달 집계·입상자 명단·전체 결과를' : '출전 학생·종목·경기 시간을'} A4로 정리해요</span>
       </div>
       <button type="button" class="btn-primary" id="repOpen">보고서 보기</button>`;
   }
@@ -1275,7 +1298,7 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
   function newReportPage(meta) {
     const page = make('section', 'pp', `
       <header class="pp-head">
-        <div><div class="pp-eyebrow">${esc(DATA.title || '')}</div><div class="pp-title">${esc(meta.label)} 경기 결과 보고</div></div>
+        <div><div class="pp-eyebrow">${esc(DATA.title || '')}</div><div class="pp-title">${esc(meta.label)} ${esc(meta.kind)}</div></div>
         <div class="pp-meta">${esc(meta.range)}<b>${esc(meta.stamp)}</b></div>
       </header>
       <div class="pp-body"><div class="pp-col"></div></div>
@@ -1304,7 +1327,7 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
     const byRegion = !state.region;
     const entries = resultEntries(rs);
     const m = medalsOf(entries);
-    const done = entries.filter((e) => hasResult(e.v)).length;
+    const pg = progressOf(entries);
     const orgOf = (e) => (byRegion ? e.r.region : e.org);
     const where = (e) => (byRegion ? `${esc(e.r.region)} · ${esc(e.org)}` : esc(e.org));
     const groups = [];
@@ -1321,7 +1344,7 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
         <div><dt>출전 경기</dt><dd>${entries.length}<small>건</small></dd></div>
         <div><dt>입상(1~3위)</dt><dd>${m[0] + m[1] + m[2]}<small>건</small></dd></div>
       </dl>
-      <p class="rp-meta">대회 기간 ${YEAR}. ${a.month}. ${a.day}.(${a.dow})${a.dateKey !== b.dateKey ? ` ~ ${b.month}. ${b.day}.(${b.dow})` : ''}${reg && reg.group ? ` · ${esc(reg.name)}${josa(reg.name, '은', '는')} ${esc(reg.group)} 소속` : ''} · 출전 ${entries.length}건 중 결과 ${done}건 반영${done < entries.length ? ' (아직 결과가 없는 경기가 있어요)' : ''}</p>`);
+      <p class="rp-meta">대회 기간 ${YEAR}. ${a.month}. ${a.day}.(${a.dow})${a.dateKey !== b.dateKey ? ` ~ ${b.month}. ${b.day}.(${b.dow})` : ''}${reg && reg.group ? ` · ${esc(reg.name)}${josa(reg.name, '은', '는')} ${esc(reg.group)} 소속` : ''} · ${pg.text}${officialAt ? ` (${fmtAt(officialAt)} 기준)` : ''}</p>`);
     groups.push({ start: () => { const wrap = make('div', 'pp-group'); return { wrap, box: wrap }; }, items: [sum] });
 
     // 2) 학교(전체 지역이면 지역)별 메달 현황
@@ -1352,7 +1375,7 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
         const v = resOf(r) || {};
         return `<tr${v.rank >= 1 && v.rank <= 3 ? ` class="t${v.rank}"` : ''}>` +
           (i ? '' : `<td class="nm" rowspan="${st.rows.length}"><b>${esc(st.name)}</b><small>${esc(gradeOf(st))} · ${esc(st.gender)}</small></td>`) +
-          `<td>${esc(r.event)}${r.note ? '<small>등록 명단</small>' : ''}</td><td>${r.month}.${r.day}(${r.dow}) ${r.time}</td><td class="n">${esc(r.group)}</td><td class="n">${rankHtml(v) || '–'}</td><td class="n">${esc(v.record || '')}</td></tr>`;
+          `<td>${esc(r.event)}${r.note ? '<small>등록 명단</small>' : ''}</td><td>${r.month}.${r.day}(${r.dow}) ${r.time}</td><td class="n">${esc(r.group)}</td><td class="n">${rankHtml(v) || (pendOf(r) ? `<span class="pend">${esc(pendOf(r))}</span>` : '–')}</td><td class="n">${esc(v.record || '')}</td></tr>`;
       }).join('')));
       groups.push(tableGroup(title, [['이름', '30mm'], ['종목', ''], ['일자·시간', '30mm'], ['부', '11mm', 'n'], ['순위', '15mm', 'n'], ['기록', '19mm', 'n']], items));
     }
@@ -1368,6 +1391,7 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
     const dates = uniq([...rs].sort(bySort).map((r) => r.dateKey)).map((k) => dateByKey[k].short);
     const meta = {
       label: reportLabel(),
+      kind: progressOf(resultEntries(rs)).kind,
       range: `대회 ${dates[0]}${dates.length > 1 ? ` ~ ${dates[dates.length - 1]}` : ''}`,
       stamp: officialAt ? `결과 기준 ${fmtAt(officialAt)}` : '공식 기록 기준',
       note: sheetNote(),
@@ -1398,7 +1422,7 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
     reportReady = true;
     const box = $('#repPages');
     box.replaceChildren(...pages.map(({ page }) => { const w = make('div', 'pp-wrap'); w.appendChild(page.cloneNode(true)); return w; }));
-    $('#repTitle').textContent = `${reportLabel()} 결과 보고서`;
+    $('#repTitle').textContent = `${reportLabel()} ${progressOf(resultEntries(reportRows())).kind}`;
     $('#repInfo').textContent = `A4 ${pages.length}쪽 · 인쇄 창에서 'PDF로 저장'을 고르면 파일로 남길 수 있어요.`;
     $('#repPrint').hidden = inViewer;
     $('#reportModal').hidden = false;
@@ -1453,10 +1477,10 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
   // 엑셀에서 바로 열리는 CSV(한글이 깨지지 않게 BOM을 붙입니다)
   function reportCsv() {
     const rs = reportRows();
-    const head = ['지역', '부', '학교급', '학교', '학년', '성별', '이름', '종목', '일자', '시간', '순위', '기록', '특이사항', '계영 팀', '비고'];
+    const head = ['지역', '부', '학교급', '학교', '학년', '성별', '이름', '종목', '일자', '시간', '순위', '기록', '특이사항·경기 상태', '계영 팀', '비고'];
     const lines = [head, ...rs.map((r) => {
       const v = resOf(r) || {};
-      return [r.region, r.group, r.level, r.school, r.grade || '', r.gender, r.name, r.event, `${r.month}월 ${r.day}일(${r.dow})`, r.time, v.rank || '', v.record || '', v.status || '', r.team, r.note];
+      return [r.region, r.group, r.level, r.school, r.grade || '', r.gender, r.name, r.event, `${r.month}월 ${r.day}일(${r.dow})`, r.time, v.rank || '', v.record || '', v.status || pendOf(r), r.team, r.note];
     })];
     const csv = '﻿' + lines.map((l) => l.map((x) => { const t = String(x ?? ''); return /[",\r\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; }).join(',')).join('\r\n');
     saveBlob(new Blob([csv], { type: 'text/csv;charset=utf-8' }), `수영대회_결과_${reportLabel().replace(/\s+/g, '_')}.csv`, '엑셀 파일을 저장했어요.');
@@ -1484,6 +1508,7 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
       officialText = text;
       const d = JSON.parse(text);
       OFFICIAL = d.r || {};
+      PENDING = d.p || {};
       officialAt = d.updatedAt ? new Date(d.updatedAt) : null;
       render();
     } catch (err) {
