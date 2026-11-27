@@ -40,6 +40,9 @@ HERE = Path(__file__).parent
 HTML = HERE / "index.html"
 OUT = HERE / "official.json"
 CACHE = HERE / "portal.json"
+PROGRAM = HERE / "program.json"  # 대회 프로그램(엑셀)에서 program.py가 만든 경기 번호·레인·명단
+# 프로그램과 포털의 학교 표기가 다를 때(같은 선수로 맞출 수 없는 경우) 쓰는 별칭
+SCHOOL_ALIAS = {"강원체중": "강원체육중"}
 CERTS = sorted((HERE / "certs").glob("*.pem"))
 UA = {"User-Agent": "Mozilla/5.0 (goseong-athletics-2026 results)"}
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -167,7 +170,8 @@ def value(e):
 
 def build(cache):
     """페이지의 일정 행, 결과(열쇠 → 순위·기록), 결과가 아직 없는 줄의 경기 상태(열쇠 → 경기 전·진행 중·결과 대기).
-    행: [지역, 부, 학교급, 학교, 학년(학년 없는 종별은 0), 성별, 성명, 종목, 일자, 시간, 라운드, 비고, 계영 팀]"""
+    행: [지역, 부, 학교급, 학교, 학년(학년 없는 종별은 0), 성별, 성명, 종목, 일자, 시간, 라운드, 비고, 계영 팀, 경기 번호순]
+    포털에 명단·기록이 있는 경기는 포털을, 아직 없는 경기는 대회 프로그램(program.json) 명단을 씁니다."""
     # 기록에서 확인된 선수·학교의 지역, 지역의 부(1부·2부)
     player_region, school_region, region_groups = {}, {}, collections.defaultdict(collections.Counter)
     for v in cache.values():
@@ -210,7 +214,7 @@ def build(cache):
                 school = school_of.get((region, gender, name), e["school"]) if is_relay(v["typ"]) else e["school"]
                 schools.add(school)
                 rows.add((region, v["group"], level, school, grade, gender, name, v["typ"], date_label(v["ymd"]),
-                          start, round_name(v["group"], v["label"]), note, e["school"] if is_relay(v["typ"]) else ""))
+                          start, round_name(v["group"], v["label"]), note, e["school"] if is_relay(v["typ"]) else "", ""))
             labels.add(stage)
             res = value(e) if has_result else {}
             for school in schools:
@@ -220,17 +224,72 @@ def build(cache):
                     results[key] = res
                 else:
                     pending[key] = pending_label(v["state"])
+    used_program = merge_program(cache, rows, results, pending, group_of)
     order = {name: i for i, name in enumerate(REGIONS)}
     lvl = {"초등부": 0, "중등부": 1, "고등부": 2}
     rows = sorted(rows, key=lambda r: (order.get(r[0], 99), r[0], lvl.get(r[2], 9), r[3], r[4], r[5], r[6],
-                                       tuple(int(x) for x in re.findall(r"\d+", r[8])), r[9]))
+                                       tuple(int(x) for x in re.findall(r"\d+", r[8])), r[9], str(r[13]).zfill(6)))
     note = ["강원체육대회 운영지원포털 경기 일정·기록 기준"]
+    if used_program:
+        note.append("포털에 아직 없는 경기는 대회 프로그램(경기 번호·레인) 명단이고, 시간은 오전·오후로만 표시합니다 — "
+                    "포털에 올라오면 시간·결과로 바뀝니다")
     if labels == {"결승"}:
         note.append("수영은 모든 종목을 결승 한 번으로 치르고, 지역마다 1부·2부로 나뉘어 따로 순위를 매깁니다")
     present = sorted({r[0] for r in rows}, key=lambda n: (order.get(n, 99), n))
     regions = [{"name": n, "token": REGIONS.get(n, n), "group": group_of.get(n, "")} for n in present]
     pending = {k: v for k, v in pending.items() if k not in results}
     return {"title": TITLE, "note": " / ".join(note), "regions": regions, "rows": [list(r) for r in rows]}, results, pending
+
+
+def merge_program(cache, rows, results, pending, group_of):
+    """포털에 아직 명단·기록이 없는 경기를 대회 프로그램 명단으로 채웁니다. 채운 줄이 있으면 True."""
+    if not PROGRAM.exists():
+        return False
+    program = json.loads(PROGRAM.read_text(encoding="utf-8"))
+    for region, group in program.get("groups", {}).items():
+        group_of.setdefault(region, group)
+    # 포털 경기: (날짜, 성별, 학교급, 학년, 종목, 부) → 경기
+    portal = {}
+    for v in cache.values():
+        gender, level, grade = parse_cat(v["cat"])
+        portal[(v["ymd"], gender, level, grade, v["typ"], v["group"])] = v
+    # 학교 이름 맞추기: 같은 지역·이름의 포털 개인 기록이 있으면 그 학교, 그 짝으로 프로그램 학교 표기의 별칭도 배웁니다.
+    named = {}
+    for v in cache.values():
+        if not is_relay(v["typ"]):
+            for e in v["results"]:
+                named.setdefault((e["region"], e["name"]), e["school"])
+    alias = {}
+    for h in program.get("heats", []):
+        for p in h["entries"]:
+            if (p["region"], p["name"]) in named:
+                alias.setdefault((p["region"], p["school"]), named[(p["region"], p["name"])])
+    # 지난 날짜에 포털 기록이 없는 경기(열리지 않았거나 기록이 없는 경기)는 '경기 전'으로 띄우지 않습니다.
+    # 프로그램 명단은 오늘 이후 경기이거나, 포털에 그날 경기가 하나도 없을 때만 씁니다.
+    today = dt.datetime.now(KST).strftime("%Y%m%d")
+    portal_days = {v["ymd"] for v in cache.values()}
+    used = False
+    for h in program.get("heats", []):
+        if h["ymd"] < today and h["ymd"] in portal_days:
+            continue
+        grade = h["grade"] if h["level"] == "초등부" else 0  # 포털 중등부는 학년이 없어 0으로 맞춥니다
+        for p in h["entries"]:
+            region = p["region"]
+            group = group_of.get(region) if group_of.get(region) in h["groups"] else h["groups"][0]
+            race = portal.get((h["ymd"], h["gender"], h["level"], grade, h["event"], group))
+            if race and (race["results"] or race["roster"]):
+                continue  # 포털에 명단·기록이 올라온 경기는 포털을 따릅니다
+            school = (named.get((region, p["name"])) or alias.get((region, p["school"]))
+                      or SCHOOL_ALIAS.get(p["school"], p["school"]))
+            start = race["time"].split("~")[0].strip() if race and race.get("time") else (h["session"] or h["start"])
+            no = f"{h['no']}-{h['heat']}" if h["heat"] else h["no"]
+            rows.add((region, group, h["level"], school, grade, h["gender"], p["name"], h["event"], date_label(h["ymd"]),
+                      start, f"{no}번 {p['lane']}레인", "", "", int(h["no"]) * 10 + int(h["heat"] or 0)))
+            key = "|".join([region, school, str(grade), p["name"], h["event"], "결승"])
+            if key not in results:
+                pending[key] = pending_label(race["state"]) if race else "경기 전"
+            used = True
+    return used
 
 
 def main():

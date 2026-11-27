@@ -1,0 +1,9486 @@
+{
+ "source": "schedule.xls",
+ "groups": {
+  "춘천": "1부",
+  "원주": "1부",
+  "강릉": "1부",
+  "속초양양": "1부",
+  "동해": "1부",
+  "태백": "1부",
+  "삼척": "1부",
+  "홍천": "1부",
+  "철원": "1부",
+  "횡성": "2부",
+  "영월": "2부",
+  "평창": "2부",
+  "정선": "2부",
+  "화천": "2부",
+  "양구": "2부",
+  "인제": "2부",
+  "고성": "2부"
+ },
+ "heats": [
+  {
+   "no": "101",
+   "heat": "1",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 1,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "최다온",
+     "region": "동해",
+     "school": "청운초",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "임상윤",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "임예호",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "채우주",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "김라온",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "김규빈",
+     "region": "춘천",
+     "school": "소양초",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "문시후",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 1
+    },
+    {
+     "lane": 8,
+     "name": "박지호",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "101",
+   "heat": "2",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 1,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "이태규",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "권라온",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "황현준",
+     "region": "강릉",
+     "school": "명주초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "박은빈",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "한성연",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "김주안",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "문성준",
+     "region": "동해",
+     "school": "삼육초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "102",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 1,
+   "event": "배영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "김나율",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "추시우",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "김지후",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "103",
+   "heat": "1",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 1,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김시아",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "엄소언",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "이다봄",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "엄시하",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "윤이나",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "103",
+   "heat": "2",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 1,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "류아진",
+     "region": "태백",
+     "school": "황지초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "정다윤",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "조하윤",
+     "region": "강릉",
+     "school": "포남초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "안서현",
+     "region": "춘천",
+     "school": "부안초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "이지효",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "104",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 2,
+   "event": "배영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김리아",
+     "region": "인제",
+     "school": "인제남초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "최지원",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "박소은",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "황해온",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "임예은",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "이주아",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "105",
+   "heat": "1",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "이선유",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "김은호",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "전재인",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "김민찬",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "105",
+   "heat": "2",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "윤호연",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "정우영",
+     "region": "삼척",
+     "school": "진주초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "오수호",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "김영재",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "노하진",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "106",
+   "heat": "1",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "배영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "정선우",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "김강한",
+     "region": "인제",
+     "school": "인제남초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "전한별",
+     "region": "고성",
+     "school": "간성초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "최환희",
+     "region": "평창",
+     "school": "대화초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "유하진",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "106",
+   "heat": "2",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "배영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "민주혁",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "정민건",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "이하율",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "전리안",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "107",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 2,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "노하선",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 2
+    },
+    {
+     "lane": 2,
+     "name": "황지민",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "이하연",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "전시연",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "정초하",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "최한나",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "박규나",
+     "region": "춘천",
+     "school": "춘천초",
+     "grade": 2
+    },
+    {
+     "lane": 8,
+     "name": "이시아",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "108",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 2,
+   "event": "배영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "김아셀",
+     "region": "인제",
+     "school": "인제남초",
+     "grade": 2
+    },
+    {
+     "lane": 2,
+     "name": "임채은",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "김하임",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "배하민",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "엄도은",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "김민주",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "김송현",
+     "region": "인제",
+     "school": "원통초",
+     "grade": 2
+    },
+    {
+     "lane": 8,
+     "name": "김서우",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "109",
+   "heat": "1",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "권현률",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "홍정연",
+     "region": "동해",
+     "school": "남호초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "배성현",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "김동민",
+     "region": "속초양양",
+     "school": "송포초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "채제민",
+     "region": "동해",
+     "school": "청운초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "김서준",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "109",
+   "heat": "2",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "이도연",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "김도윤",
+     "region": "강릉",
+     "school": "연곡초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "이재윤",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "이예준",
+     "region": "강릉",
+     "school": "동명초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "110",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "배영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "정해솔",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "이하람",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "방시우",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "김규민",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "111",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "안세현",
+     "region": "동해",
+     "school": "동호초",
+     "grade": 3
+    },
+    {
+     "lane": 2,
+     "name": "김은재",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "박가빈",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "전연후",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "나윤서",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "한지우",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "김지율",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 3
+    },
+    {
+     "lane": 8,
+     "name": "김가인",
+     "region": "춘천",
+     "school": "소양초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "112",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "배영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "윤지유",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "황혜리",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "전진",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "박서아",
+     "region": "고성",
+     "school": "거진초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "113",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "홍예준",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "유현진",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "이재혁",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "곽범준",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "이승민",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "김규원",
+     "region": "강릉",
+     "school": "연곡초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "이지율",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "114",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "배영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "홍서준",
+     "region": "인제",
+     "school": "인제남초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "오시윤",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "박주원",
+     "region": "고성",
+     "school": "대진초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "115",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 4,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김서윤",
+     "region": "강릉",
+     "school": "주문진초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "김태희",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "이나원",
+     "region": "강릉",
+     "school": "영동초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "홍은수",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "김미서",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "116",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 4,
+   "event": "배영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "황서아",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "김채린",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "오채원",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "김가인",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "김라임",
+     "region": "인제",
+     "school": "인제남초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "조가연",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "117",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "배영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "배도형",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "신지후",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "장도훈",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "김경회",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "추윤찬",
+     "region": "강릉",
+     "school": "동명초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "공윤",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "118",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "배영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "신윤휘",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "배시온",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "김한준",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "119",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 5,
+   "event": "배영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "권하린",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "곽다인",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "김지우",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "김나령",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "이다연",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "120",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "배영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "권형주",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "이서율",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "강부민",
+     "region": "동해",
+     "school": "삼육초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "최혁순",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "신호윤",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "121",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 6,
+   "event": "배영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김지현",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "김소이",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "허채원",
+     "region": "인제",
+     "school": "원통초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "박소윤",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "조현미",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "122",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "배영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "이민욱",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "박한울",
+     "region": "강릉",
+     "school": "솔올중",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "이시율",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "이승환",
+     "region": "영월",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "김윤",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "123",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "배영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "홍예린",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "류아린",
+     "region": "태백",
+     "school": "황지중",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "김도희",
+     "region": "영월",
+     "school": "석정여중",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "우다연",
+     "region": "양구",
+     "school": "강원체중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "124",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "자유형 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "정세영",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "김하윤",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "김동현",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "하재영",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "김희광",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "125",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 5,
+   "event": "자유형 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "류아민",
+     "region": "태백",
+     "school": "장성초",
+     "grade": 5
+    },
+    {
+     "lane": 2,
+     "name": "정라희",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "신민채",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "이도영",
+     "region": "춘천",
+     "school": "남춘천초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "정라희",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "김초은",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "126",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "자유형 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "조건하",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "이재아",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "초유현",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "김영훈",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "우다율",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "127",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 6,
+   "event": "자유형 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김나윤",
+     "region": "춘천",
+     "school": "신동초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "권민서",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "김연아",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "신지아",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "128",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "고강혁",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "김지원",
+     "region": "원주",
+     "school": "남원주중",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "김도현",
+     "region": "양구",
+     "school": "강원체중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "129",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 4,
+     "name": "여하윤",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "우시은",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "박가현",
+     "region": "양구",
+     "school": "석천중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "130",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "배영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "진율",
+     "region": "동해",
+     "school": "예람중",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "이시율",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "서재윤",
+     "region": "원주",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "남예찬",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "김율",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "김희성",
+     "region": "양구",
+     "school": "양구중",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "131",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "배영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "김소은",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "우다연",
+     "region": "양구",
+     "school": "강원체중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "132",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "평영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "구강모",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "안도윤",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "이안",
+     "region": "동해",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "김윤",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "김무성",
+     "region": "양구",
+     "school": "석천중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "133",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "평영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "김가율",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "신지우",
+     "region": "원주",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "박가현",
+     "region": "양구",
+     "school": "석천중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "134",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "접영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "임주찬",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "김준수",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "조윤재",
+     "region": "양구",
+     "school": "양구중",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "손동진",
+     "region": "인제",
+     "school": "강원체중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "135",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "접영 200m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 4,
+     "name": "장명화",
+     "region": "양구",
+     "school": "석천중",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "136",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 1,
+   "event": "접영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "전우현",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "이수호",
+     "region": "강릉",
+     "school": "명주초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "김규빈",
+     "region": "춘천",
+     "school": "소양초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "오유석",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "채우주",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "남예준",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 1
+    },
+    {
+     "lane": 8,
+     "name": "황차린",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "137",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 1,
+   "event": "접영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "엄시하",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "문예빈",
+     "region": "춘천",
+     "school": "봉의초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "홍소결",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "차하은",
+     "region": "동해",
+     "school": "삼육초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "김민정",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "김아린",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "138",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 1,
+   "event": "접영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "신하윤",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "지윤서",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "장예서",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "139",
+   "heat": "1",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "접영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "모이준",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "문현빈",
+     "region": "춘천",
+     "school": "교대부설초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "이선유",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "김승범",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "박다한",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "139",
+   "heat": "2",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "접영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "최하준",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "김영재",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "이우림",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "민동연",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "홍재이",
+     "region": "동해",
+     "school": "북평초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "140",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "접영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "전정운",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "박서준",
+     "region": "고성",
+     "school": "대진초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "이시현",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "최환희",
+     "region": "평창",
+     "school": "대화초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "이승온",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "강지우",
+     "region": "인제",
+     "school": "한계초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "141",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 2,
+   "event": "접영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "박민아",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 2
+    },
+    {
+     "lane": 2,
+     "name": "김솔",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "박규나",
+     "region": "춘천",
+     "school": "춘천초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "남은조",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "황지민",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "성민하",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "이하연",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "142",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 2,
+   "event": "접영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "정아영",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "기가령",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "배하민",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "엄도은",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "김아셀",
+     "region": "인제",
+     "school": "인제남초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "김하임",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "143",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "접영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "하정우",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "이이안",
+     "region": "동해",
+     "school": "남호초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "김무중",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "김태훈",
+     "region": "동해",
+     "school": "청운초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "이예준",
+     "region": "강릉",
+     "school": "동명초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "강윤후",
+     "region": "동해",
+     "school": "삼육초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "144",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "접영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "이태윤",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "김동율",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "주다온",
+     "region": "고성",
+     "school": "대진초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "145",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "접영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "정지원",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "김단비",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "박예온",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "문유빈",
+     "region": "춘천",
+     "school": "교대부설초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "우시아",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "허라온",
+     "region": "강릉",
+     "school": "남산초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "146",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "접영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "조아연",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "김유안",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "김아린",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "147",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "접영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "김부건",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "탁서온",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "홍은우",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "박민성",
+     "region": "강릉",
+     "school": "교동초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "148",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "접영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "유하진",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "김도경",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "전우주",
+     "region": "고성",
+     "school": "간성초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "정아랑",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "149",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 4,
+   "event": "접영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "이나원",
+     "region": "강릉",
+     "school": "영동초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "김도담",
+     "region": "동해",
+     "school": "북평초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "최연서",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "이수",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "남가혜",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "엄수현",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 4
+    },
+    {
+     "lane": 8,
+     "name": "김리현",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "150",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "접영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "최민재",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 2,
+     "name": "이지한",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "조재준",
+     "region": "강릉",
+     "school": "송양초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "박정민",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "이승재",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "김도훈",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 5
+    },
+    {
+     "lane": 8,
+     "name": "이학준",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "151",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 5,
+   "event": "접영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "하채빈",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "이소윤",
+     "region": "춘천",
+     "school": "남부초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "김단아",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "강나율",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "강이수",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "152",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "접영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "김범준",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "박종윤",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "하승빈",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "장백강",
+     "region": "춘천",
+     "school": "동춘천초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "153",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "접영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "최준우",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "방민재",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "엄예성",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "이태건",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "정아인",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "154",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 6,
+   "event": "접영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "유시현",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "설하임",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "허재경",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "김소율",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "김서하",
+     "region": "인제",
+     "school": "원통초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "155",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "접영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "홍혜승",
+     "region": "강릉",
+     "school": "관동중",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "김태욱",
+     "region": "동해",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "변동해",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "김지원",
+     "region": "원주",
+     "school": "남원주중",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "임도현",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "천연재",
+     "region": "강릉",
+     "school": "율곡중",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "박솔",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "156",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "접영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "최성운",
+     "region": "영월",
+     "school": "강원체중",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "구자훈",
+     "region": "양구",
+     "school": "석천중",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "최시윤",
+     "region": "인제",
+     "school": "인제중",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "157",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "접영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "유윤서",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "김규리",
+     "region": "강릉",
+     "school": "솔올중",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "김레아",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "강보민",
+     "region": "동해",
+     "school": "예람중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "158",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 400m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "정찬희",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 2,
+     "name": "신현빈",
+     "region": "동해",
+     "school": "북평중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "박재윤",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "이연우",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "김도현",
+     "region": "양구",
+     "school": "강원체중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "159",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 400m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 4,
+     "name": "여하윤",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "160",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 0,
+   "event": "계영 400m",
+   "groups": [
+    "1부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "161",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 0,
+   "event": "계영 400m",
+   "groups": [
+    "2부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "162",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 0,
+   "event": "계영 400m",
+   "groups": [
+    "1부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "163",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 0,
+   "event": "계영 400m",
+   "groups": [
+    "2부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "164",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "계영 400m",
+   "groups": [
+    "1부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "165",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "계영 400m",
+   "groups": [
+    "2부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "166",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "계영 400m",
+   "groups": [
+    "1부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "167",
+   "heat": "",
+   "ymd": "20261126",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "계영 400m",
+   "groups": [
+    "2부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "201",
+   "heat": "1",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 1,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "김형찬",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "박지호",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "최지우",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "김하솔",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "권라온",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "문성준",
+     "region": "동해",
+     "school": "삼육초",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "김라온",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "201",
+   "heat": "2",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 1,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "한성연",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "임상윤",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "이수호",
+     "region": "강릉",
+     "school": "명주초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "윤도하",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "남예준",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "박은빈",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "이태규",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "202",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 1,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "박지원",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "황차린",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "강건이",
+     "region": "영월",
+     "school": "옥동초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "김나율",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "203",
+   "heat": "1",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 1,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "윤이나",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "정다윤",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "조하윤",
+     "region": "강릉",
+     "school": "포남초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "이지효",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "문예빈",
+     "region": "춘천",
+     "school": "봉의초",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "류아진",
+     "region": "태백",
+     "school": "황지초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "203",
+   "heat": "2",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 1,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "이하린",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "차하은",
+     "region": "동해",
+     "school": "삼육초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "이다봄",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "최하윤",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "안서현",
+     "region": "춘천",
+     "school": "부안초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "김아린",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "김시아",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "204",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 1,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "이주아",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "최지원",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "김리아",
+     "region": "인제",
+     "school": "인제남초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "장예서",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "김서윤",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "김지안",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "임예은",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 1
+    },
+    {
+     "lane": 8,
+     "name": "지윤서",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "205",
+   "heat": "1",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "문현빈",
+     "region": "춘천",
+     "school": "교대부설초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "노하진",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "민동연",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "김승범",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "정우영",
+     "region": "삼척",
+     "school": "진주초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "김민찬",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "205",
+   "heat": "2",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "홍재이",
+     "region": "동해",
+     "school": "북평초",
+     "grade": 2
+    },
+    {
+     "lane": 2,
+     "name": "이우림",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "박다한",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "오수호",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "지예준",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "이로운",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "모이준",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "206",
+   "heat": "1",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "강지우",
+     "region": "인제",
+     "school": "한계초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "유하진",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "정현익",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "박서준",
+     "region": "고성",
+     "school": "대진초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "이하율",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "206",
+   "heat": "2",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "전한별",
+     "region": "고성",
+     "school": "간성초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "이시현",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "김태하",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "정민건",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "이연우",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "207",
+   "heat": "1",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 2,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "이시아",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "강규리",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "노하선",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "박민아",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "권윤서",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "김가윤",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "207",
+   "heat": "2",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 2,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "성민하",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "안다온",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "남은조",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "전시연",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "최한나",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "정아윤",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 2
+    },
+    {
+     "lane": 8,
+     "name": "정초하",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "208",
+   "heat": "1",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 2,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "임채은",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "김송현",
+     "region": "인제",
+     "school": "원통초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "기가령",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "김민정",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "208",
+   "heat": "2",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 2,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김서우",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "김재이",
+     "region": "고성",
+     "school": "거진초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "신서아",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "김민주",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "정아영",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "209",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "김동민",
+     "region": "속초양양",
+     "school": "송포초",
+     "grade": 3
+    },
+    {
+     "lane": 2,
+     "name": "이도연",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "이강이",
+     "region": "강릉",
+     "school": "명주초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "문성진",
+     "region": "동해",
+     "school": "삼육초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "김태윤",
+     "region": "춘천",
+     "school": "퇴계초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "이재윤",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "전연우",
+     "region": "강릉",
+     "school": "명주초",
+     "grade": 3
+    },
+    {
+     "lane": 8,
+     "name": "홍정연",
+     "region": "동해",
+     "school": "남호초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "210",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "정해솔",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "이하람",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "정우찬",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "김동율",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "성윤제",
+     "region": "고성",
+     "school": "거진초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "강로운",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "211",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "나윤서",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 3
+    },
+    {
+     "lane": 2,
+     "name": "박가빈",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "전연후",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "신윤아",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "김민주",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "허라온",
+     "region": "강릉",
+     "school": "남산초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "이다인",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 3
+    },
+    {
+     "lane": 8,
+     "name": "이누리",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "212",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "조아연",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "유지안",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "김아린",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "박서아",
+     "region": "고성",
+     "school": "거진초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "213",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "박성진",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "전시우",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "송서호",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "탁서온",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "박민우",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "박민성",
+     "region": "강릉",
+     "school": "교동초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "이재혁",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 4
+    },
+    {
+     "lane": 8,
+     "name": "이지율",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "214",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "박주원",
+     "region": "고성",
+     "school": "대진초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "정단우",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "전우주",
+     "region": "고성",
+     "school": "간성초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "방민건",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "조연우",
+     "region": "고성",
+     "school": "간성초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "정아랑",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "조현서",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    },
+    {
+     "lane": 8,
+     "name": "홍서준",
+     "region": "인제",
+     "school": "인제남초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "215",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 4,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "이제이",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "한가빈",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "함채민",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "유은율",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "김예안",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "216",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 4,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "황서아",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "주나연",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "이지수",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "김리현",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "이예진",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "217",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "자유형 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "김태양",
+     "region": "동해",
+     "school": "동호초",
+     "grade": 5
+    },
+    {
+     "lane": 2,
+     "name": "조재준",
+     "region": "강릉",
+     "school": "송양초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "김하윤",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "김범",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "공윤",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "경민준",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 5
+    },
+    {
+     "lane": 8,
+     "name": "이학준",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "218",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 5,
+   "event": "자유형 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "김나은",
+     "region": "동해",
+     "school": "북평초",
+     "grade": 5
+    },
+    {
+     "lane": 2,
+     "name": "이성연",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "천재희",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "권하린",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "신민채",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "서정윤",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "류아민",
+     "region": "태백",
+     "school": "장성초",
+     "grade": 5
+    },
+    {
+     "lane": 8,
+     "name": "김민서",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "219",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "장백강",
+     "region": "춘천",
+     "school": "동춘천초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "하승빈",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "강부민",
+     "region": "동해",
+     "school": "삼육초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "이서율",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "220",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "이태건",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    },
+    {
+     "lane": 2,
+     "name": "전설",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "이훈우",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "엄예성",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "김형윤",
+     "region": "고성",
+     "school": "거진초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "신리호",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "김지호",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 6
+    },
+    {
+     "lane": 8,
+     "name": "정아인",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "221",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 6,
+   "event": "자유형 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "이시우",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 6
+    },
+    {
+     "lane": 2,
+     "name": "유시현",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "설하임",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "김서하",
+     "region": "인제",
+     "school": "원통초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "정희연",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "허채원",
+     "region": "인제",
+     "school": "원통초",
+     "grade": 6
+    },
+    {
+     "lane": 8,
+     "name": "김소임",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "222",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "박찬",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 2
+    },
+    {
+     "lane": 2,
+     "name": "황재훈",
+     "region": "강릉",
+     "school": "율곡중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "이주호",
+     "region": "원주",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "문도준",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "천연재",
+     "region": "강릉",
+     "school": "율곡중",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "진율",
+     "region": "동해",
+     "school": "예람중",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "조윤우",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "223",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "공태웅",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "최성운",
+     "region": "영월",
+     "school": "강원체중",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "이원준",
+     "region": "고성",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "박지환",
+     "region": "영월",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "구자훈",
+     "region": "양구",
+     "school": "석천중",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "224",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "김연서",
+     "region": "강릉",
+     "school": "솔올중",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "이아윤",
+     "region": "원주",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "김규리",
+     "region": "강릉",
+     "school": "솔올중",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "우시은",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "225",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "김도희",
+     "region": "영월",
+     "school": "석정여중",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "양수빈",
+     "region": "양구",
+     "school": "양구중",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "박서인",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "이다빈",
+     "region": "인제",
+     "school": "원통중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "226",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "배영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "김서준",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 3
+    },
+    {
+     "lane": 2,
+     "name": "배성현",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "김승해",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "채제민",
+     "region": "동해",
+     "school": "청운초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "김도윤",
+     "region": "강릉",
+     "school": "연곡초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "권현률",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "방시우",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 3
+    },
+    {
+     "lane": 8,
+     "name": "이태윤",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "227",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "배영 100m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김은재",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "김지율",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "한지우",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "이채민",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "정소은",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "안세현",
+     "region": "동해",
+     "school": "동호초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "228",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "배영 100m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "윤지유",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "전진",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "황혜리",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "229",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "배영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "홍예준",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "김규원",
+     "region": "강릉",
+     "school": "연곡초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "유현진",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "곽범준",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "이승민",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "임수현",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 4
+    },
+    {
+     "lane": 8,
+     "name": "오시윤",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "230",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 4,
+   "event": "배영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "김서윤",
+     "region": "강릉",
+     "school": "주문진초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "김태희",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "김미서",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "조가연",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "이수",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "오채원",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "김가인",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 4
+    },
+    {
+     "lane": 8,
+     "name": "김채린",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "231",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "배영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "추윤찬",
+     "region": "강릉",
+     "school": "동명초",
+     "grade": 5
+    },
+    {
+     "lane": 2,
+     "name": "김경회",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "장도훈",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "신지후",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "배시온",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "신윤휘",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 5
+    },
+    {
+     "lane": 8,
+     "name": "김한준",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "232",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 5,
+   "event": "배영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "정라희",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "곽다인",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "김지우",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "김나령",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "이다연",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "233",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "배영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "권형주",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "엄현빈",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "신호윤",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "234",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 6,
+   "event": "배영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김륜하",
+     "region": "춘천",
+     "school": "효제초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "김지현",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "김소이",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "박소윤",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "조현미",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "235",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "배영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "박한울",
+     "region": "강릉",
+     "school": "솔올중",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "이민욱",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "서재윤",
+     "region": "원주",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "남예찬",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "이승환",
+     "region": "영월",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "김율",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 1
+    },
+    {
+     "lane": 8,
+     "name": "김희성",
+     "region": "양구",
+     "school": "양구중",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "236",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "배영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김소은",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "김채이",
+     "region": "속초양양",
+     "school": "양양중",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "홍예린",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "류아린",
+     "region": "태백",
+     "school": "황지중",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "권가을",
+     "region": "양구",
+     "school": "석천중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "237",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "개인혼영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "진찬",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "박준우",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "238",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 4,
+   "event": "개인혼영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "홍은수",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "이지아",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "최서안",
+     "region": "동해",
+     "school": "남호초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "최서은",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "김예안",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "박지연",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "239",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "개인혼영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "유준서",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "배도형",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "김윤제",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "김희광",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "240",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 5,
+   "event": "개인혼영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "최서유",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "강이수",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "이소윤",
+     "region": "춘천",
+     "school": "남부초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "신채윤",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "241",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "개인혼영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김하록",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "조건하",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "엄현빈",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "임서호",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "242",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 6,
+   "event": "개인혼영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "송지유",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "신지아",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "243",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "개인혼영 200m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "임주찬",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "박찬",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "임도현",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "엄주민",
+     "region": "영월",
+     "school": "영월중",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "최시윤",
+     "region": "인제",
+     "school": "인제중",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "244",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오전",
+   "start": "09:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "개인혼영 200m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 4,
+     "name": "권가을",
+     "region": "양구",
+     "school": "석천중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "245",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 1,
+   "event": "평영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "윤도하",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "전우현",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "최종현",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "최지우",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "김하솔",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "최다온",
+     "region": "동해",
+     "school": "청운초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "246",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 1,
+   "event": "평영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "박지원",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "김지후",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "강건이",
+     "region": "영월",
+     "school": "옥동초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "247",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 1,
+   "event": "평영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "엄소언",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "이하린",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "최하윤",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "김민정",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "홍소결",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "248",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 1,
+   "event": "평영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "황해온",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "김지안",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "박소은",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "신하윤",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "김서윤",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "249",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "평영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "지예준",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "윤호연",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "이로운",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "전재인",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "장세인",
+     "region": "강릉",
+     "school": "동명초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "김은호",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "250",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 2,
+   "event": "평영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "전정운",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 2,
+     "name": "정선우",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "이승온",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "전리안",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "민주혁",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "김태하",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "김강한",
+     "region": "인제",
+     "school": "인제남초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "251",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 2,
+   "event": "평영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "안다온",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "정아윤",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "김솔",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "김가윤",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "권윤서",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "강규리",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "252",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 2,
+   "event": "평영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "김민정",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "신서아",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "김재이",
+     "region": "고성",
+     "school": "거진초",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "253",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "평영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "강윤후",
+     "region": "동해",
+     "school": "삼육초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "함도형",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "지혜성",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "전연우",
+     "region": "강릉",
+     "school": "명주초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "조은성",
+     "region": "속초양양",
+     "school": "조산초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "254",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "평영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "정찬호",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "박선우",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "노지후",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "김규민",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "최지환",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "255",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "평영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "이누리",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 3
+    },
+    {
+     "lane": 2,
+     "name": "윤소연",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "최아원",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "신지아",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "정지원",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "황찬율",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "조하민",
+     "region": "강릉",
+     "school": "포남초",
+     "grade": 3
+    },
+    {
+     "lane": 8,
+     "name": "이다인",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "256",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "평영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 4,
+     "name": "박민지",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "문규연",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "257",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "평영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "송온유",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "진찬",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "정민준",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "이다겸",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "한서호",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "258",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "평영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "이승빈",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "김동율",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "조현서",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "259",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 4,
+   "event": "평영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "이제이",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "엄소이",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "메이캐런",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "이지아",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "전승",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "최하은",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "주나연",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    },
+    {
+     "lane": 8,
+     "name": "김라임",
+     "region": "인제",
+     "school": "인제남초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "260",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "평영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "정시훈",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 5
+    },
+    {
+     "lane": 2,
+     "name": "김동건",
+     "region": "속초양양",
+     "school": "송포초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "김윤제",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "김지호",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "김로하",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "서태윤",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "최서진",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "261",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "평영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "서이솔",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "정우진",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "권하준",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "황우진",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "경민준",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "262",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 5,
+   "event": "평영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "홍예은",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 5
+    },
+    {
+     "lane": 2,
+     "name": "최시안",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "최사랑",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "엄서윤",
+     "region": "춘천",
+     "school": "교대부설초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "이세인",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "김나은",
+     "region": "동해",
+     "school": "북평초",
+     "grade": 5
+    },
+    {
+     "lane": 8,
+     "name": "이가빈",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "263",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "평영 50m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "박주환",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "어윤",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "최정휴",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "안도현",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "김하록",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "264",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "평영 50m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "방민재",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "김승현",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "문규범",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "김지호",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "265",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 6,
+   "event": "평영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "이서윤",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 6
+    },
+    {
+     "lane": 2,
+     "name": "김륜하",
+     "region": "춘천",
+     "school": "효제초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "김윤슬",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "장한별",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "정희연",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "허재경",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "266",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "평영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "이안",
+     "region": "동해",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "고강혁",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "이단",
+     "region": "동해",
+     "school": "강원체중",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "박솔",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "임하윤",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "267",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "평영 50m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "김가율",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "강보민",
+     "region": "동해",
+     "school": "예람중",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "양채림",
+     "region": "강릉",
+     "school": "솔올중",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "김하엘",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 5,
+     "name": "박채이",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "엄정빈",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "268",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "접영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "하정우",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "김무중",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "이이안",
+     "region": "동해",
+     "school": "남호초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "김민국",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "주다온",
+     "region": "고성",
+     "school": "대진초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "269",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "접영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "우시아",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "문유빈",
+     "region": "춘천",
+     "school": "교대부설초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "최이현",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "김단비",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "박예온",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 3
+    },
+    {
+     "lane": 8,
+     "name": "김유안",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "270",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "접영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "조건원",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "김부건",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "김래현",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "임수현",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "홍은우",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "김도경",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "유하진",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 4
+    },
+    {
+     "lane": 8,
+     "name": "박준우",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "271",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 4,
+   "event": "접영 100m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 4,
+     "name": "엄수현",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "남가혜",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "272",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "접영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "최민재",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 2,
+     "name": "김태양",
+     "region": "동해",
+     "school": "동호초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "유준서",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "이지한",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "이승재",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "박정민",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 5
+    },
+    {
+     "lane": 8,
+     "name": "김도훈",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "273",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 5,
+   "event": "접영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "하채빈",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "강나율",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "김단아",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "최서유",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "신채윤",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "274",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "접영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김범준",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "박종윤",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "최준우",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "임서호",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "275",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 6,
+   "event": "접영 100m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 4,
+     "name": "김소율",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "276",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "접영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "홍혜승",
+     "region": "강릉",
+     "school": "관동중",
+     "grade": 1
+    },
+    {
+     "lane": 2,
+     "name": "변동해",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "이지율",
+     "region": "강릉",
+     "school": "관동중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "김준수",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "조윤재",
+     "region": "양구",
+     "school": "양구중",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "손동진",
+     "region": "인제",
+     "school": "강원체중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "277",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "접영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "김레아",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "유윤서",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "장명화",
+     "region": "양구",
+     "school": "석천중",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "278",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 800m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "신현빈",
+     "region": "동해",
+     "school": "북평중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "정찬희",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "박재윤",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "이연우",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "279",
+   "heat": "",
+   "ymd": "20261127",
+   "session": "오후",
+   "start": "14:30",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 800m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 4,
+     "name": "한유림",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "301",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "자유형 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "김태윤",
+     "region": "춘천",
+     "school": "퇴계초",
+     "grade": 3
+    },
+    {
+     "lane": 2,
+     "name": "김승해",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "문성진",
+     "region": "동해",
+     "school": "삼육초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "이강이",
+     "region": "강릉",
+     "school": "명주초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "정우찬",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "김민국",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    },
+    {
+     "lane": 8,
+     "name": "성윤제",
+     "region": "고성",
+     "school": "거진초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "302",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "자유형 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "김가인",
+     "region": "춘천",
+     "school": "소양초",
+     "grade": 3
+    },
+    {
+     "lane": 2,
+     "name": "정소은",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "김민주",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "최이현",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "이채민",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "신윤아",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 3
+    },
+    {
+     "lane": 8,
+     "name": "유지안",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "303",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "자유형 100m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "박성진",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "김래현",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "박민우",
+     "region": "홍천",
+     "school": "홍천초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "송서호",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "전시우",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "조건원",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "304",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "자유형 100m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "정단우",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "조연우",
+     "region": "고성",
+     "school": "간성초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "방민건",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "305",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 4,
+   "event": "자유형 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "김도담",
+     "region": "동해",
+     "school": "북평초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "유은율",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "함채민",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "한가빈",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 4
+    },
+    {
+     "lane": 5,
+     "name": "최연서",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "이지수",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 4
+    },
+    {
+     "lane": 8,
+     "name": "이예진",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "306",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "자유형 100m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "정세영",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "김동현",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "김범",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "하재영",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "307",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 5,
+   "event": "자유형 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "서정윤",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 5
+    },
+    {
+     "lane": 2,
+     "name": "천재희",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "이성연",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "엄서윤",
+     "region": "춘천",
+     "school": "교대부설초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "김민서",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "김초은",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "308",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "자유형 100m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "김영훈",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "초유현",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "이재아",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "309",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "자유형 100m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "이훈우",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "신리호",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "김형윤",
+     "region": "고성",
+     "school": "거진초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "우다율",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "전설",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "최혁순",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "310",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 6,
+   "event": "자유형 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "송지유",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 6
+    },
+    {
+     "lane": 2,
+     "name": "이시우",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "권민서",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "김연아",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "김나윤",
+     "region": "춘천",
+     "school": "신동초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "김소임",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "311",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 100m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "이주호",
+     "region": "원주",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 3,
+     "name": "황재훈",
+     "region": "강릉",
+     "school": "율곡중",
+     "grade": 1
+    },
+    {
+     "lane": 4,
+     "name": "문도준",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "이지율",
+     "region": "강릉",
+     "school": "관동중",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "조윤우",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "김태욱",
+     "region": "동해",
+     "school": "강원체중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "312",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 100m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "박지환",
+     "region": "영월",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "이원준",
+     "region": "고성",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 5,
+     "name": "엄주민",
+     "region": "영월",
+     "school": "영월중",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "공태웅",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "313",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "자유형 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "한유림",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "이아윤",
+     "region": "원주",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "김연서",
+     "region": "강릉",
+     "school": "솔올중",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "박서인",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 1
+    },
+    {
+     "lane": 7,
+     "name": "양수빈",
+     "region": "양구",
+     "school": "양구중",
+     "grade": 2
+    },
+    {
+     "lane": 8,
+     "name": "이다빈",
+     "region": "인제",
+     "school": "원통중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "314",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 3,
+   "event": "평영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "조은성",
+     "region": "속초양양",
+     "school": "조산초",
+     "grade": 3
+    },
+    {
+     "lane": 2,
+     "name": "함도형",
+     "region": "강릉",
+     "school": "유천초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "지혜성",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "노지후",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 3
+    },
+    {
+     "lane": 6,
+     "name": "박선우",
+     "region": "평창",
+     "school": "평창초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "정찬호",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 3
+    },
+    {
+     "lane": 8,
+     "name": "최지환",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "315",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 3,
+   "event": "평영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "윤소연",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 3
+    },
+    {
+     "lane": 2,
+     "name": "최아원",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "신지아",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "조하민",
+     "region": "강릉",
+     "school": "포남초",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "황찬율",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 3
+    },
+    {
+     "lane": 7,
+     "name": "박민지",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 3
+    },
+    {
+     "lane": 8,
+     "name": "문규연",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "no": "316",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 4,
+   "event": "평영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "송온유",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "한서호",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "이다겸",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "정민준",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "김동율",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "이승빈",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "317",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 4,
+   "event": "평영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "최서안",
+     "region": "동해",
+     "school": "남호초",
+     "grade": 4
+    },
+    {
+     "lane": 2,
+     "name": "엄소이",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 4
+    },
+    {
+     "lane": 3,
+     "name": "메이캐런",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 4
+    },
+    {
+     "lane": 4,
+     "name": "최서은",
+     "region": "삼척",
+     "school": "서부초",
+     "grade": 4
+    },
+    {
+     "lane": 6,
+     "name": "최하은",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 4
+    },
+    {
+     "lane": 7,
+     "name": "전승",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 4
+    },
+    {
+     "lane": 8,
+     "name": "박지연",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 4
+    }
+   ]
+  },
+  {
+   "no": "318",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "평영 100m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "정시훈",
+     "region": "철원",
+     "school": "동송초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "서태윤",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "김지호",
+     "region": "춘천",
+     "school": "우석초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "김로하",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "최서진",
+     "region": "춘천",
+     "school": "봄내초",
+     "grade": 5
+    },
+    {
+     "lane": 7,
+     "name": "김동건",
+     "region": "속초양양",
+     "school": "송포초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "319",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 5,
+   "event": "평영 100m",
+   "groups": [
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "황우진",
+     "region": "영월",
+     "school": "영월초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "정우진",
+     "region": "횡성",
+     "school": "성남초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "서이솔",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "권하준",
+     "region": "인제",
+     "school": "인제초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "320",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 5,
+   "event": "평영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "정라희",
+     "region": "속초양양",
+     "school": "양양초",
+     "grade": 5
+    },
+    {
+     "lane": 2,
+     "name": "이도영",
+     "region": "춘천",
+     "school": "남춘천초",
+     "grade": 5
+    },
+    {
+     "lane": 3,
+     "name": "이세인",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 5
+    },
+    {
+     "lane": 4,
+     "name": "최사랑",
+     "region": "원주",
+     "school": "만대초",
+     "grade": 5
+    },
+    {
+     "lane": 5,
+     "name": "최시안",
+     "region": "강릉",
+     "school": "강릉초",
+     "grade": 5
+    },
+    {
+     "lane": 6,
+     "name": "홍예은",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 5
+    },
+    {
+     "lane": 8,
+     "name": "이가빈",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 5
+    }
+   ]
+  },
+  {
+   "no": "321",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 6,
+   "event": "평영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 1,
+     "name": "어윤",
+     "region": "동해",
+     "school": "동해중앙초",
+     "grade": 6
+    },
+    {
+     "lane": 2,
+     "name": "안도현",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 6
+    },
+    {
+     "lane": 3,
+     "name": "최정휴",
+     "region": "강릉",
+     "school": "율곡초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "박주환",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 6
+    },
+    {
+     "lane": 6,
+     "name": "김승현",
+     "region": "화천",
+     "school": "화천초",
+     "grade": 6
+    },
+    {
+     "lane": 7,
+     "name": "문규범",
+     "region": "양구",
+     "school": "죽리초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "322",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 6,
+   "event": "평영 100m",
+   "groups": [
+    "1부"
+   ],
+   "entries": [
+    {
+     "lane": 3,
+     "name": "장한별",
+     "region": "원주",
+     "school": "버들초",
+     "grade": 6
+    },
+    {
+     "lane": 4,
+     "name": "김윤슬",
+     "region": "강릉",
+     "school": "한솔초",
+     "grade": 6
+    },
+    {
+     "lane": 5,
+     "name": "이서윤",
+     "region": "원주",
+     "school": "북원초",
+     "grade": 6
+    }
+   ]
+  },
+  {
+   "no": "323",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "평영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "구강모",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 1
+    },
+    {
+     "lane": 3,
+     "name": "이단",
+     "region": "동해",
+     "school": "강원체중",
+     "grade": 3
+    },
+    {
+     "lane": 4,
+     "name": "안도윤",
+     "region": "원주",
+     "school": "버들중",
+     "grade": 2
+    },
+    {
+     "lane": 6,
+     "name": "임하윤",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 2
+    },
+    {
+     "lane": 7,
+     "name": "김무성",
+     "region": "양구",
+     "school": "석천중",
+     "grade": 1
+    }
+   ]
+  },
+  {
+   "no": "324",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "평영 100m",
+   "groups": [
+    "1부",
+    "2부"
+   ],
+   "entries": [
+    {
+     "lane": 2,
+     "name": "김채이",
+     "region": "속초양양",
+     "school": "양양중",
+     "grade": 3
+    },
+    {
+     "lane": 3,
+     "name": "김하엘",
+     "region": "춘천",
+     "school": "강원체중",
+     "grade": 2
+    },
+    {
+     "lane": 4,
+     "name": "양채림",
+     "region": "강릉",
+     "school": "솔올중",
+     "grade": 3
+    },
+    {
+     "lane": 5,
+     "name": "박채이",
+     "region": "춘천",
+     "school": "우석중",
+     "grade": 1
+    },
+    {
+     "lane": 6,
+     "name": "신지우",
+     "region": "원주",
+     "school": "강원체중",
+     "grade": 1
+    },
+    {
+     "lane": 8,
+     "name": "엄정빈",
+     "region": "평창",
+     "school": "평창중",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "no": "325",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 0,
+   "event": "혼계영 200m",
+   "groups": [
+    "1부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "326",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "초등부",
+   "grade": 0,
+   "event": "혼계영 200m",
+   "groups": [
+    "2부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "327",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 0,
+   "event": "혼계영 200m",
+   "groups": [
+    "1부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "328",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "초등부",
+   "grade": 0,
+   "event": "혼계영 200m",
+   "groups": [
+    "2부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "329",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "혼계영 400m",
+   "groups": [
+    "1부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "330",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "남",
+   "level": "중등부",
+   "grade": 0,
+   "event": "혼계영 400m",
+   "groups": [
+    "2부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "331",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "혼계영 400m",
+   "groups": [
+    "1부"
+   ],
+   "entries": []
+  },
+  {
+   "no": "332",
+   "heat": "",
+   "ymd": "20261128",
+   "session": "오전",
+   "start": "09:00",
+   "gender": "여",
+   "level": "중등부",
+   "grade": 0,
+   "event": "혼계영 400m",
+   "groups": [
+    "2부"
+   ],
+   "entries": []
+  }
+ ]
+}
