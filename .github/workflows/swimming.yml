@@ -1,12 +1,17 @@
 name: 수영 경기 일정·결과 갱신
 
 # 강원체육대회 운영지원포털에서 강원 시군 선수의 수영 일정·결과를 받아 swimming/ 페이지에 반영합니다.
-# 11/26·27 경기는 모두 끝났고, 11/28에 경기가 더 올라오는지 한국 시간 07~21시에 30분마다 확인합니다.
+# GitHub 예약 실행이 자주 늦거나 빠져서(11/28 아침에도 한 시간 가까이 한 번도 돌지 않음), 한 번 시작된 실행이
+# 5분마다 확인하며 최대 5시간 반, 대회 끝(11/28 20:00)까지 돕니다. 이 파일·update.py·program.json을 main에
+# 올리면 바로 시작하고(돌던 실행은 끝내고 새로), 예약 실행은 끊겼을 때 다시 잇는 예비용입니다.
 on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/swimming.yml, swimming/update.py, swimming/program.json]
   schedule:
-    - cron: "17,47 22-23 27 11 *"   # 한국 시간 11/28 07~08시 (UTC 11/27)
-    - cron: "17,47 0-12 28 11 *"    # 한국 시간 11/28 09~21시
-  workflow_dispatch:                # Actions 탭에서 손으로 실행
+    - cron: "17 22-23 27 11 *"   # 한국 시간 11/28 07~08시 (UTC 11/27)
+    - cron: "17 0-10 28 11 *"    # 한국 시간 11/28 09~19시
+  workflow_dispatch:             # Actions 탭에서 손으로 실행 = 돌던 실행을 끝내고 새로 시작
     inputs:
       all:
         description: "이미 받은 결과까지 전부 다시 읽기"
@@ -18,12 +23,13 @@ permissions:
 
 concurrency:
   group: swimming
-  cancel-in-progress: false
+  # 올리기·손으로 실행은 돌던 실행을 끝내고 바로 시작. 예약 실행은 앞 실행이 끝나길 기다렸다 이어 갑니다.
+  cancel-in-progress: ${{ github.event_name != 'schedule' }}
 
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
 
@@ -31,17 +37,31 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: 포털에서 일정·결과 받기 → 바뀌면 커밋 (GitHub Pages가 자동으로 다시 배포)
+      - name: 포털 첫 확인 (실패하면 이 단계만 실패로 남기고 아래 반복은 계속)
+        continue-on-error: true
         env:
           ARGS: ${{ inputs.all && '--all' || '' }}
-          EVENT: ${{ github.event_name }}
+        run: python swimming/update.py $ARGS || { sleep 60; python swimming/update.py $ARGS; }
+
+      - name: 5분마다 포털 확인 → 바뀌면 커밋 (GitHub Pages가 자동으로 다시 배포)
+        shell: bash
         run: |
-          # 예약 실행은 대회가 끝나면(내년 같은 날짜 포함) 건너뜁니다.
-          if [ "$EVENT" = schedule ] && [ "$(TZ=Asia/Seoul date +%Y%m%d%H)" -ge 2026112822 ]; then echo "대회 끝 — 건너뜀"; exit 0; fi
-          python swimming/update.py $ARGS
+          set +e   # 한 번 실패(포털·네트워크 오류)해도 멈추지 않고 다음 확인 때 다시
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add swimming/index.html swimming/official.json swimming/portal.json
-          if git diff --cached --quiet; then echo "바뀐 내용 없음"; exit 0; fi
-          git commit -q -m "수영 결과 갱신 $(TZ=Asia/Seoul date '+%m-%d %H:%M')"
-          git pull -q --rebase && git push -q
+          sync() { git pull -q --rebase || { git rebase --abort 2>/dev/null; git reset -q --hard "@{u}"; }; }
+          end=202611282000                  # 대회 끝(내년 같은 날짜 예약 실행도 여기서 바로 멈춤)
+          deadline=$((SECONDS + 330 * 60))  # 작업 시간 한도(6시간) 전에 마무리
+          first=1
+          while :; do
+            now=$(TZ=Asia/Seoul date +%Y%m%d%H%M)
+            if [ "$now" -ge "$end" ] || [ "$SECONDS" -ge "$deadline" ]; then echo "멈춤 ($now)"; break; fi
+            [ "$first" = 1 ] || { sync; python swimming/update.py; }
+            first=0
+            git add swimming/index.html swimming/official.json swimming/portal.json
+            git diff --cached --quiet || git commit -q -m "수영 결과 갱신 $(TZ=Asia/Seoul date '+%m-%d %H:%M')"
+            if [ "$(git rev-list --count "@{u}..HEAD")" != 0 ]; then
+              sync; git push -q || echo "푸시 실패 — 다음 확인 때 다시"
+            fi
+            sleep 300
+          done
