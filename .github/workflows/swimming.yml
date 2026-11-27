@@ -1,0 +1,47 @@
+name: 수영 경기 일정·결과 갱신
+
+# 강원체육대회 운영지원포털에서 고성 선수의 수영 일정·결과를 받아 swimming/ 페이지에 반영합니다.
+# 11/26·27 경기는 모두 끝났고, 11/28에 경기가 더 올라오는지 한국 시간 07~21시에 30분마다 확인합니다.
+on:
+  schedule:
+    - cron: "17,47 22-23 27 11 *"   # 한국 시간 11/28 07~08시 (UTC 11/27)
+    - cron: "17,47 0-12 28 11 *"    # 한국 시간 11/28 09~21시
+  workflow_dispatch:                # Actions 탭에서 손으로 실행
+    inputs:
+      all:
+        description: "이미 받은 결과까지 전부 다시 읽기"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: swimming
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 포털에서 고성 일정·결과 받기 → 바뀌면 커밋 (GitHub Pages가 자동으로 다시 배포)
+        env:
+          ARGS: ${{ inputs.all && '--all' || '' }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          # 예약 실행은 대회가 끝나면(내년 같은 날짜 포함) 건너뜁니다.
+          if [ "$EVENT" = schedule ] && [ "$(TZ=Asia/Seoul date +%Y%m%d%H)" -ge 2026112822 ]; then echo "대회 끝 — 건너뜀"; exit 0; fi
+          python swimming/update.py $ARGS
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add swimming/index.html swimming/official.json swimming/portal.json
+          if git diff --cached --quiet; then echo "바뀐 내용 없음"; exit 0; fi
+          git commit -q -m "수영 결과 갱신 $(TZ=Asia/Seoul date '+%m-%d %H:%M')"
+          git pull -q --rebase && git push -q
