@@ -157,7 +157,7 @@ def value(e):
 
 def build(cache):
     """페이지의 일정 행과 결과(열쇠 → 순위·기록).
-    행: [지역, 부, 학교급, 학교, 학년(학년 없는 종별은 0), 성별, 성명, 종목, 일자, 시간, 라운드, 비고]"""
+    행: [지역, 부, 학교급, 학교, 학년(학년 없는 종별은 0), 성별, 성명, 종목, 일자, 시간, 라운드, 비고, 계영 팀]"""
     # 기록에서 확인된 선수·학교의 지역, 지역의 부(1부·2부)
     player_region, school_region, region_groups = {}, {}, collections.defaultdict(collections.Counter)
     for v in cache.values():
@@ -200,7 +200,7 @@ def build(cache):
                 school = school_of.get((region, gender, name), e["school"]) if is_relay(v["typ"]) else e["school"]
                 schools.add(school)
                 rows.add((region, v["group"], level, school, grade, gender, name, v["typ"], date_label(v["ymd"]),
-                          start, round_name(v["group"], v["label"]), note))
+                          start, round_name(v["group"], v["label"]), note, e["school"] if is_relay(v["typ"]) else ""))
             labels.add(stage)
             res = value(e) if has_result else {}
             if not res:
